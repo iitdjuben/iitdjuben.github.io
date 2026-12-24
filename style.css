@@ -1,0 +1,35 @@
+body{margin:0}
+a{color:#B93A08}a:hover{color:#7A2605}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #B93A08;outline-offset:3px}
+.chip{min-height:44px;padding:0 18px;font:500 15px Inter,sans-serif;background:#FFFFFF;color:#18181B;border:1px solid #18181B;cursor:pointer}
+.chip[aria-pressed="true"]{background:#18181B;color:#FFFFFF}
+.track{transition:transform .5s ease}
+.slide{transition:visibility .5s}
+.seg{flex:1 1 0;min-width:0;height:44px;padding:0;border:0;background:none;cursor:pointer;display:flex;align-items:center}
+@media (prefers-reduced-motion:reduce){.track,.slide{transition:none}}
+.soc{color:#18181B;transition:color .2s}
+.soc-ig:hover,.soc-ig:focus-visible{color:#C13584}
+.soc-in:hover,.soc-in:focus-visible{color:#0A66C2}
+.soc-dc:hover,.soc-dc:focus-visible{color:#5865F2}
+.dot{width:auto;min-width:24px;height:24px;padding:0 4px;border:0;background:none;cursor:pointer;display:flex;align-items:center;justify-content:center}
+.dot span{transition:width .3s ease}
+@media (prefers-reduced-motion:reduce){.soc,.dot span{transition:none}}
+.lift{transition:opacity .25s,visibility .25s}
+.lift button{width:48px;height:52px;padding:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;font:500 12px Inter,sans-serif;background:#FFFFFF;color:#18181B;border:1px solid #18181B;cursor:pointer;transition:background .2s,color .2s}
+.lift button:hover{background:#18181B;color:#FFFFFF}
+@media (prefers-reduced-motion:reduce){.lift,.lift button{transition:none}}
+[hidden]{display:none!important}
+.dot > span{width:6px;height:6px}
+.dot[aria-current="true"] > span{width:28px;height:3px}
+.lift{position:fixed;right:16px;bottom:24px;z-index:5;display:flex;flex-direction:column;gap:6px;opacity:0;visibility:hidden}
+.lift.on{opacity:1;visibility:visible}
+@media (max-width:700px){.lift{right:8px;bottom:12px;flex-direction:row}}
+/* phones: project cards become compact rows, footer names sit in two columns */
+@media (max-width:600px){
+.card:not([hidden]){display:grid!important;grid-template-columns:104px minmax(0,1fr);gap:8px 16px!important;padding:24px 0 12px;border-top:1px solid #CFCFD6}
+.card > *{grid-column:2}
+.card > .slot{grid-column:1;grid-row:1 / span 6;aspect-ratio:1 / 1!important}
+ul:has(> .card){row-gap:0!important}
+nav[aria-label="Places I have studied and worked"]{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px!important}
+nav[aria-label="Places I have studied and worked"] a{justify-content:center;padding:0 8px!important;font-size:15px!important}
+}
