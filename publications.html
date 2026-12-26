@@ -553,6 +553,17 @@ class Component extends DCLogic {
       tip.setAttribute('cy', (side * 9 + m).toFixed(1));
     });
   }
+  // ants keep a little space between them, so they never stand on top of each other
+  apart(ants, gap, s) {
+    for (let i = 0; i < ants.length; i++) for (let k = i + 1; k < ants.length; k++) {
+      const a = ants[i], b = ants[k];
+      let dx = b.x - a.x, dy = b.y - a.y, d = Math.hypot(dx, dy);
+      if (d >= gap) continue;
+      if (d < 0.5) { dx = Math.cos(i * 2.4); dy = Math.sin(i * 2.4); d = 1; }
+      const push = (gap - d) / 2 * Math.min(1, s * 28);
+      a.x -= dx / d * push; a.y -= dy / d * push; b.x += dx / d * push; b.y += dy / d * push;
+    }
+  }
   // Worker ants: they come out of the hole with cubes and circles, and build the next paper piece by piece
   crew(dt) {
     const root = this.liftBox && this.liftBox.parentNode, layer = root && root.querySelector('[data-crew]');
@@ -634,6 +645,7 @@ class Component extends DCLogic {
       if (job.idle > 4) { job.idle = 0; const set = here[Math.floor(Math.random() * here.length)].set; here.filter((p) => p.set === set).slice(0, 24).forEach((p) => show(p, false)); }
     } else job.idle = 0;
     const bug = this.bug;
+    this.apart(ants.filter((a) => a.mode !== 'in' && !(open && Math.hypot(a.x - hole[0], a.y + home.top - hole[1]) < 30)), small ? 32 : 40, s);
     ants.forEach((a, n) => {
       const quit = () => { if (a.job) a.job.who = null; a.job = null; a.mode = 'in'; a.wait = 0.5 + Math.random() * 2.5; a.el.style.visibility = 'hidden'; };
       if (a.mode === 'in') {
@@ -643,6 +655,7 @@ class Component extends DCLogic {
         const todo = here.filter((p) => !p.done && !p.who);
         if (!todo.length) return;
         const start = open ? hole : side();
+        if (ants.some((o) => o !== a && o.mode !== 'in' && Math.hypot(o.x - start[0], o.y + home.top - start[1]) < 46)) return;
         todo.sort((p, q) => Math.hypot(p.at[0] - start[0], p.at[1] - start[1]) - Math.hypot(q.at[0] - start[0], q.at[1] - start[1]));
         // half go for the closest shape, half for any other, so several shapes grow together
         a.job = n % 2 ? todo[Math.floor(Math.random() * todo.length)] : todo[Math.floor(Math.random() * Math.min(5, todo.length))];
@@ -666,7 +679,16 @@ class Component extends DCLogic {
       const reach = a.mode === 'bring' ? 40 * size : 5;
       const swing = Math.atan2(Math.sin(Math.atan2(dy, dx) - a.dir), Math.cos(Math.atan2(dy, dx) - a.dir));
       const fast = bug.time < (a.flee || 0) ? 170 : a.mode === 'bring' ? 58 : 78;
-      const go = fast * s * (last && Math.abs(swing) > 0.9 ? 0.25 : 1);
+      let go = fast * s * (last && Math.abs(swing) > 0.9 ? 0.25 : 1), slide = 0;
+      ants.forEach((o) => {
+        if (o === a || o.mode === 'in') return;
+        const ox = o.x - a.x, oy = o.y - a.y, far = Math.hypot(ox, oy);
+        if (far > 58 || (ox * Math.cos(a.dir) + oy * Math.sin(a.dir)) < far * 0.5) return;   // only those in front
+        if (Math.cos(o.dir - a.dir) > 0.2) { if ((a.held = (a.held || 0) + s) < 2.5) go *= 0.15; else if (a.held > 4) a.held = 0; }
+        else slide = 46 * s;
+      });
+      if (Math.hypot(a.x - bug.x, a.y - (bug.y || 0)) < 62 && layer.offsetParent) { const d = Math.hypot(a.x - bug.x, a.y - bug.y) || 1; a.x += (a.x - bug.x) / d * 70 * s; a.y += (a.y - bug.y) / d * 70 * s; }
+      if (slide) { a.x -= Math.sin(a.dir) * slide; a.y += Math.cos(a.dir) * slide; }
       a.dir += Math.max(-7 * s, Math.min(7 * s, swing));
       a.x = Math.max(0, Math.min(W, a.x + Math.cos(a.dir) * go)); a.y += Math.sin(a.dir) * go;
       if (last && left < reach + 3) {
