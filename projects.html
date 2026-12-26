@@ -4,36 +4,562 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Projects, Juben Basumatary</title>
-<meta name="description" content="XR, 3D and film work by Juben Basumatary.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Space+Grotesk:wght@600&amp;display=swap">
-<link rel="stylesheet" href="style.css">
-<script src="site.js" defer></script>
+<meta name="description" content="XR, VR and game projects by Juben Basumatary.">
+<meta property="og:title" content="Projects, Juben Basumatary">
+<meta property="og:description" content="XR, VR and game projects by Juben Basumatary.">
+<link rel="icon" href="images/ant.svg" type="image/svg+xml">
+<style>html{overflow-x:clip}</style>
+<link rel="canonical" href="https://iitdjuben.github.io/projects.html">
+<script>(function(){var m=window.matchMedia('(max-width: 767px)');if(m.matches)location.replace('projects-phone.html'+location.search+location.hash)})()</script>
+<script src="./support.js"></script>
 </head>
 <body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Space+Grotesk:wght@600&amp;display=swap">
+<style>
+body{margin:0}
+a{color:#B93A08}a:hover{color:#7A2605}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #B93A08;outline-offset:3px}
+.chip{min-height:44px;padding:0 18px;font:500 15px Inter,sans-serif;background:#FFFFFF;color:#18181B;border:1px solid #18181B;cursor:pointer}
+.chip[aria-pressed="true"]{background:#18181B;color:#FFFFFF}
+.lift{transition:opacity .25s,visibility .25s}
+.lift button{width:48px;height:52px;padding:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;font:500 12px Inter,sans-serif;background:#FFFFFF;color:#18181B;border:1px solid #18181B;cursor:pointer;transition:background .2s,color .2s,box-shadow .2s}
+.lift button:hover{background:#18181B;color:#FFFFFF}
+@media (prefers-reduced-motion:reduce){.lift,.lift button{transition:none}}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;box-sizing:border-box;padding:0 14px;font:500 15px/20px Inter,sans-serif;text-decoration:none;border:1px solid #18181B;border-radius:12px;cursor:pointer;transition:background .2s,border-color .2s,box-shadow .2s}
+.btn:has(> .ico:first-child){padding-left:10px}
+.btn:has(> .ico:last-child){padding-right:10px}
+.ico{flex:none}
+.btn-fill,.btn-fill:hover{background:#18181B;color:#FFFFFF}
+.btn-fill:hover{background:#3F3F47;border-color:#3F3F47}
+.btn-fill:active{background:#000000;border-color:#000000}
+.btn-line,.btn-line:hover{background:#FFFFFF;color:#18181B}
+.btn-line:hover{background:#E7E7EC}
+.btn-line:active{background:#CFCFD6}
+.btn-accent{background:#FFFFFF;color:#B93A08;border-color:#B93A08}
+.btn-accent:hover{background:#B93A08;color:#FFFFFF}
+.btn-accent:active{background:#7A2605;border-color:#7A2605;color:#FFFFFF}
+.btn-wide{display:flex;width:100%;min-height:52px;font-size:16px}
+.tile{background:transparent;color:#FFFFFF;border:1px solid #A1A1AA;border-radius:12px;transition:background .2s,color .2s,border-color .2s}
+.tile:hover{background:#FFFFFF;color:#18181B;border-color:#FFFFFF}
+.tile:active{background:#CFCFD6;border-color:#CFCFD6}
+.mark{mix-blend-mode:screen;filter:grayscale(1) invert(1) brightness(1.3);transition:filter .2s}
+.mark-solid{filter:brightness(0) invert(1)}
+.tile:hover .mark{mix-blend-mode:multiply;filter:grayscale(1)}
+.tile:hover .mark-solid{filter:brightness(0)}
+.tile:focus-visible{outline-color:#FFFFFF}
+.chip,.lift button{border-radius:12px}
+.chip{transition:background .2s,box-shadow .2s}
+.chip[aria-pressed="false"]:hover{background:#E7E7EC}
+.btn,.chip,.flip,.lift button{box-shadow:0 1px 2px rgba(24,24,27,0.12),0 4px 10px rgba(24,24,27,0.14)}
+.btn:hover,.chip:hover,.flip:hover,.lift button:hover{box-shadow:0 2px 4px rgba(24,24,27,0.14),0 8px 18px rgba(24,24,27,0.20)}
+.btn:active,.chip:active,.flip:active,.lift button:active{box-shadow:0 1px 2px rgba(24,24,27,0.16)}
+.topbar{position:sticky;top:0;z-index:4;background:#FFFFFF;box-shadow:0 1px 0 #E1E1E7}
+main > section,footer{scroll-margin-top:78px}
+a,button{scroll-margin-top:90px}
+.filters{position:sticky;top:78px;z-index:3;background:#FFFFFF;box-shadow:0 1px 0 #CFCFD6}
+.filters > div{max-width:1200px;margin:0 auto;padding:12px clamp(20px, 4vw, 40px);box-sizing:border-box;display:flex;flex-wrap:wrap;gap:8px}
+.filters .chip{flex:none}
+main > .filters + section{scroll-margin-top:146px}
+main a{scroll-margin-top:160px}
+.btn,.chip,.flip,.tile,.mark,.lift button{transition:box-shadow .12s}
+.topbar nav a{position:relative}
+.topbar nav a::before{content:"";position:absolute;inset:-16px -12px}
+@media (hover:hover){.topbar a:hover{color:#B93A08 !important}.topbar nav a:hover{border-bottom-color:#B93A08 !important}}
+.topbar a:active{color:#7A2605 !important}
+@media (prefers-reduced-motion:reduce){.btn,.tile,.chip{transition:none}}
+main > section{background-image:radial-gradient(circle at center,#BDBDC6 1px,transparent 1.5px) !important;background-size:22px 22px !important}
+.topbar nav{margin-left:auto}
+.antbtn{display:inline-flex;align-items:center;justify-content:center;gap:7px;min-height:44px;box-sizing:border-box;min-width:192px;padding:6px 14px;border:1.5px solid #18181B;border-radius:12px;background:#FFFFFF;color:#18181B;font:500 15px/1.2 Inter,sans-serif;white-space:nowrap;cursor:pointer;transition:background .2s,color .2s}
+.antbtn:hover{background:#18181B;color:#FFFFFF}
+.antbtn:focus-visible{outline:3px solid #B93A08;outline-offset:2px}
+.antbtn svg{flex:none}
+.antbtn .zz{display:none}
+[data-asleep] .antbtn .zz{display:inline}
+[data-asleep] .antbtn .up{display:none}
+[data-asleep] [data-ant],[data-asleep] [data-crew],[data-asleep] [data-gang],[data-asleep] [data-edge-ants],[data-asleep] [data-story] > div:first-child{display:none!important}
+.antsay{position:absolute;left:0;top:0;margin:0;box-sizing:border-box;width:max-content;max-width:200px;padding:8px 12px;background:#FFFFFF;border:1.5px solid #18181B;border-radius:12px;box-shadow:0 4px 12px rgba(24,24,27,.16);font:500 14px/1.35 Inter,sans-serif;color:#18181B;text-align:center;opacity:0;transition:opacity .18s}
+.antsay[data-on]{opacity:1}
+.antsay::after{content:"";position:absolute;left:var(--tail,50%);bottom:-7px;width:11px;height:11px;margin-left:-6px;background:#FFFFFF;border:solid #18181B;border-width:0 1.5px 1.5px 0;transform:rotate(45deg)}
+.antsay[data-under]::after{bottom:auto;top:-7px;transform:rotate(225deg)}
+.yard{position:relative;aspect-ratio:4/3;background:#F3F3F5;box-shadow:inset 0 0 0 1px #CFCFD6;cursor:help;touch-action:pan-y}
+.yard > svg,.yard > canvas{position:absolute;inset:0;width:100%;height:100%}
+.yard [data-crew] > svg{opacity:0}
+[data-asleep] [data-ants]{display:none}
+</style>
+</helmet>
 <div style="font-family: Inter, sans-serif; font-size: 16px; color: #18181B; background: #FFFFFF; overflow-wrap: break-word">
-<header style="max-width: 1200px; margin: 0 auto; padding: 0 clamp(20px, 4vw, 40px); box-sizing: border-box; padding-top: 16px; padding-bottom: 16px; display: flex; flex-wrap: wrap; gap: 4px 32px; align-items: center; justify-content: space-between"><a href="index.html" style="display: inline-flex; align-items: center; min-height: 44px; font-size: 18px; color: #18181B; text-decoration: none; font-family: 'Space Grotesk', sans-serif; font-weight: 600; letter-spacing: -0.02em; text-wrap: balance">Juben Basumatary</a><nav aria-label="Main" style="display: flex; flex-wrap: wrap; gap: 4px 24px"><a href="index.html" style="display: inline-flex; align-items: center; min-height: 44px; font-size: 16px; color: #18181B; text-decoration: none; border-bottom: 2px solid transparent; font-weight: 400">Home</a><a href="projects.html" aria-current="page" style="display: inline-flex; align-items: center; min-height: 44px; font-size: 16px; color: #18181B; text-decoration: none; border-bottom: 2px solid #B93A08; font-weight: 600">Projects</a><a href="publications.html" style="display: inline-flex; align-items: center; min-height: 44px; font-size: 16px; color: #18181B; text-decoration: none; border-bottom: 2px solid transparent; font-weight: 400">Publications</a></nav></header>
+<div class="topbar"><header style="max-width: 1200px; margin: 0 auto; padding: 0 clamp(20px, 4vw, 40px); box-sizing: border-box; padding-top: 16px; padding-bottom: 16px; display: flex; flex-wrap: wrap; gap: 4px 32px; align-items: center; justify-content: space-between"><a href="index.html" style="display: inline-flex; align-items: center; min-height: 44px; font-size: 18px; color: #18181B; text-decoration: none; font-family: 'Space Grotesk', sans-serif; font-weight: 600; letter-spacing: -0.02em; text-wrap: balance">Juben Basumatary</a><nav aria-label="Main" style="display: flex; flex-wrap: wrap; gap: 4px 24px"><a href="index.html" style="display: inline-flex; align-items: center; min-height: 44px; font-size: 16px; color: #18181B; text-decoration: none; border-bottom: 2px solid transparent; font-weight: 400">Home</a><a href="projects.html" aria-current="page" style="display: inline-flex; align-items: center; min-height: 44px; font-size: 16px; color: #18181B; text-decoration: none; border-bottom: 2px solid #B93A08; font-weight: 600">Projects</a><a href="publications.html" style="display: inline-flex; align-items: center; min-height: 44px; font-size: 16px; color: #18181B; text-decoration: none; border-bottom: 2px solid transparent; font-weight: 400">Publications</a></nav><button type="button" class="antbtn" aria-label="Let the ants sleep" data-rest="Let the ants sleep" data-wake="Wake the ants"><svg class="up" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M9 9L5 6M9 12H4M9 15l-4 3M15 9l4-3M15 12h5M15 15l4 3M10.500 5L9 2.500M13.500 5L15 2.500"></path><circle cx="12" cy="6.500" r="2" fill="currentColor"></circle><circle cx="12" cy="11" r="1.800" fill="currentColor"></circle><ellipse cx="12" cy="17" rx="3" ry="4" fill="currentColor"></ellipse></svg><svg class="zz" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11h7l-7 8h7M14 4h6l-6 7h6"></path></svg><span data-word="">Let the ants sleep</span></button></header></div>
 <main>
-<section style="max-width: 1200px; margin: 0 auto; padding: 0 clamp(20px, 4vw, 40px); box-sizing: border-box; padding-top: 56px; padding-bottom: 40px; display: flex; flex-direction: column; gap: 24px"><h1 style="margin: 0; font-size: clamp(42px, 6vw, 76px); line-height: 1.02; font-family: 'Space Grotesk', sans-serif; font-weight: 600; letter-spacing: -0.02em; text-wrap: balance">Projects</h1><p style="margin: 0; font-size: 20px; line-height: 1.55; color: #18181B; max-width: 66ch">XR, 3D and film work: the software, and the results on video.</p><div role="group" aria-label="Filter projects by type" style="display: flex; flex-wrap: wrap; gap: 8px"><button type="button" class="chip" aria-pressed="true" data-pick="All">All</button><button type="button" class="chip" aria-pressed="false" data-pick="VR">VR</button><button type="button" class="chip" aria-pressed="false" data-pick="MR">MR</button><button type="button" class="chip" aria-pressed="false" data-pick="AR">AR</button><button type="button" class="chip" aria-pressed="false" data-pick="3D">3D</button><button type="button" class="chip" aria-pressed="false" data-pick="Film">Film</button><button type="button" class="chip" aria-pressed="false" data-pick="UI">UI</button><button type="button" class="chip" aria-pressed="false" data-pick="Research">Research</button></div></section>
-<section style="background: #FFFFFF; border-top: 1px solid #CFCFD6"><div style="max-width: 1200px; margin: 0 auto; padding: 0 clamp(20px, 4vw, 40px); box-sizing: border-box; padding-top: 48px; padding-bottom: clamp(48px, 6vw, 72px); display: flex; flex-direction: column; gap: 32px"><ul aria-label="All projects" style="list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(300px, 100%), 1fr)); gap: 48px 24px; align-items: start">
-<li class="card" data-kind="VR" style="min-width: 0; display: flex; flex-direction: column; gap: 10px"><div class="slot" style="width: 100%; aspect-ratio: 4 / 3; box-sizing: border-box; padding-top: 12px; display: flex; justify-content: center; align-items: flex-start; text-align: center; font-size: 13px; line-height: 1.3; color: #55555E; background-color: #E9E9ED; background-image: linear-gradient(to top right, transparent calc(50% - 0.6px), #BDBDC6 50%, transparent calc(50% + 0.6px)), linear-gradient(to bottom right, transparent calc(50% - 0.6px), #BDBDC6 50%, transparent calc(50% + 0.6px)); border: 1px solid #CFCFD6">Project image</div><h3 style="margin: 0; font-size: 22px; line-height: 1.25; font-family: 'Space Grotesk', sans-serif; font-weight: 600; letter-spacing: -0.02em; text-wrap: balance">VR Fire Training</h3><p style="margin: 0; font-size: 15px; color: #55555E">VR, 2024</p><p style="margin: 0; font-size: 16px; line-height: 1.55; color: #55555E; max-width: 66ch">Fire drills for Godrej &amp; Boyce Plant 13A, practised in VR instead of on the factory floor.</p><div style="display: flex; flex-wrap: wrap; gap: 8px"><span style="padding: 5px 10px; font-size: 14px; background: #F3F3F5; border: 1px solid #CFCFD6">Maya</span><span style="padding: 5px 10px; font-size: 14px; background: #F3F3F5; border: 1px solid #CFCFD6">Unity</span><span style="padding: 5px 10px; font-size: 14px; background: #F3F3F5; border: 1px solid #CFCFD6">C#</span></div><div><a href="project.html" style="display: inline-flex; align-items: center; min-height: 44px; font-weight: 500; color: #B93A08; text-underline-offset: 4px">View project</a></div></li>
-<li class="card" data-kind="MR" style="min-width: 0; display: flex; flex-direction: column; gap: 10px"><div class="slot" style="width: 100%; aspect-ratio: 4 / 3; box-sizing: border-box; padding-top: 12px; display: flex; justify-content: center; align-items: flex-start; text-align: center; font-size: 13px; line-height: 1.3; color: #55555E; background-color: #E9E9ED; background-image: linear-gradient(to top right, transparent calc(50% - 0.6px), #BDBDC6 50%, transparent calc(50% + 0.6px)), linear-gradient(to bottom right, transparent calc(50% - 0.6px), #BDBDC6 50%, transparent calc(50% + 0.6px)); border: 1px solid #CFCFD6">Project image</div><h3 style="margin: 0; font-size: 22px; line-height: 1.25; font-family: 'Space Grotesk', sans-serif; font-weight: 600; letter-spacing: -0.02em; text-wrap: balance">Eggcellent Escape</h3><p style="margin: 0; font-size: 15px; color: #55555E">Mixed reality game, 2024</p><p style="margin: 0; font-size: 16px; line-height: 1.55; color: #55555E; max-width: 66ch">A mixed reality game where you chase virtual chickens hiding around your real room.</p><div style="display: flex; flex-wrap: wrap; gap: 8px"><span style="padding: 5px 10px; font-size: 14px; background: #F3F3F5; border: 1px solid #CFCFD6">Unity</span><span style="padding: 5px 10px; font-size: 14px; background: #F3F3F5; border: 1px solid #CFCFD6">Maya</span><span style="padding: 5px 10px; font-size: 14px; background: #F3F3F5; border: 1px solid #CFCFD6">Blender</span><span style="padding: 5px 10px; font-size: 14px; background: #F3F3F5; border: 1px solid #CFCFD6">Premiere Pro</span></div><div><a href="project.html" style="display: inline-flex; align-items: center; min-height: 44px; font-weight: 500; color: #B93A08; text-underline-offset: 4px">View project</a></div></li>
-<li class="card" data-kind="Research" style="min-width: 0; display: flex; flex-direction: column; gap: 10px"><div class="slot" style="width: 100%; aspect-ratio: 4 / 3; box-sizing: border-box; padding-top: 12px; display: flex; justify-content: center; align-items: flex-start; text-align: center; font-size: 13px; line-height: 1.3; color: #55555E; background-color: #E9E9ED; background-image: linear-gradient(to top right, transparent calc(50% - 0.6px), #BDBDC6 50%, transparent calc(50% + 0.6px)), linear-gradient(to bottom right, transparent calc(50% - 0.6px), #BDBDC6 50%, transparent calc(50% + 0.6px)); border: 1px solid #CFCFD6">Project image</div><h3 style="margin: 0; font-size: 22px; line-height: 1.25; font-family: 'Space Grotesk', sans-serif; font-weight: 600; letter-spacing: -0.02em; text-wrap: balance">Orbital Launcher VR</h3><p style="margin: 0; font-size: 15px; color: #55555E">VR research, 2026</p><p style="margin: 0; font-size: 16px; line-height: 1.55; color: #55555E; max-width: 66ch">A multi-stage orbital launcher assembly simulation in VR.</p><div style="display: flex; flex-wrap: wrap; gap: 8px"><span style="padding: 5px 10px; font-size: 14px; background: #F3F3F5; border: 1px solid #CFCFD6">Unity</span></div><div><a href="project.html" style="display: inline-flex; align-items: center; min-height: 44px; font-weight: 500; color: #B93A08; text-underline-offset: 4px">View project</a></div></li>
-<li class="card" data-kind="3D" style="min-width: 0; display: flex; flex-direction: column; gap: 10px"><div class="slot" style="width: 100%; aspect-ratio: 4 / 3; box-sizing: border-box; padding-top: 12px; display: flex; justify-content: center; align-items: flex-start; text-align: center; font-size: 13px; line-height: 1.3; color: #55555E; background-color: #E9E9ED; background-image: linear-gradient(to top right, transparent calc(50% - 0.6px), #BDBDC6 50%, transparent calc(50% + 0.6px)), linear-gradient(to bottom right, transparent calc(50% - 0.6px), #BDBDC6 50%, transparent calc(50% + 0.6px)); border: 1px solid #CFCFD6">Project image</div><h3 style="margin: 0; font-size: 22px; line-height: 1.25; font-family: 'Space Grotesk', sans-serif; font-weight: 600; letter-spacing: -0.02em; text-wrap: balance">Whispers of the Butterfly</h3><p style="margin: 0; font-size: 15px; color: #55555E">Environment design, 2024</p><p style="margin: 0; font-size: 16px; line-height: 1.55; color: #55555E; max-width: 66ch">A dreamy, surreal world built from a story.</p><div style="display: flex; flex-wrap: wrap; gap: 8px"><span style="padding: 5px 10px; font-size: 14px; background: #F3F3F5; border: 1px solid #CFCFD6">Unreal Engine</span><span style="padding: 5px 10px; font-size: 14px; background: #F3F3F5; border: 1px solid #CFCFD6">Maya</span><span style="padding: 5px 10px; font-size: 14px; background: #F3F3F5; border: 1px solid #CFCFD6">Blender</span></div><div><a href="project.html" style="display: inline-flex; align-items: center; min-height: 44px; font-weight: 500; color: #B93A08; text-underline-offset: 4px">View project</a></div></li>
-<li class="card" data-kind="VR" style="min-width: 0; display: flex; flex-direction: column; gap: 10px"><div class="slot" style="width: 100%; aspect-ratio: 4 / 3; box-sizing: border-box; padding-top: 12px; display: flex; justify-content: center; align-items: flex-start; text-align: center; font-size: 13px; line-height: 1.3; color: #55555E; background-color: #E9E9ED; background-image: linear-gradient(to top right, transparent calc(50% - 0.6px), #BDBDC6 50%, transparent calc(50% + 0.6px)), linear-gradient(to bottom right, transparent calc(50% - 0.6px), #BDBDC6 50%, transparent calc(50% + 0.6px)); border: 1px solid #CFCFD6">Project image</div><h3 style="margin: 0; font-size: 22px; line-height: 1.25; font-family: 'Space Grotesk', sans-serif; font-weight: 600; letter-spacing: -0.02em; text-wrap: balance">Nakshatra</h3><p style="margin: 0; font-size: 15px; color: #55555E">VR experience, [YEAR]</p><p style="margin: 0; font-size: 16px; line-height: 1.55; color: #55555E; max-width: 66ch">A VR experience under the night sky.</p><div style="display: flex; flex-wrap: wrap; gap: 8px"><span style="padding: 5px 10px; font-size: 14px; background: #F3F3F5; border: 1px solid #CFCFD6">Unity</span><span style="padding: 5px 10px; font-size: 14px; background: #F3F3F5; border: 1px solid #CFCFD6">Blender</span></div><div><a href="project.html" style="display: inline-flex; align-items: center; min-height: 44px; font-weight: 500; color: #B93A08; text-underline-offset: 4px">View project</a></div></li>
-<li class="card" data-kind="VR" style="min-width: 0; display: flex; flex-direction: column; gap: 10px"><div class="slot" style="width: 100%; aspect-ratio: 4 / 3; box-sizing: border-box; padding-top: 12px; display: flex; justify-content: center; align-items: flex-start; text-align: center; font-size: 13px; line-height: 1.3; color: #55555E; background-color: #E9E9ED; background-image: linear-gradient(to top right, transparent calc(50% - 0.6px), #BDBDC6 50%, transparent calc(50% + 0.6px)), linear-gradient(to bottom right, transparent calc(50% - 0.6px), #BDBDC6 50%, transparent calc(50% + 0.6px)); border: 1px solid #CFCFD6">Project image</div><h3 style="margin: 0; font-size: 22px; line-height: 1.25; font-family: 'Space Grotesk', sans-serif; font-weight: 600; letter-spacing: -0.02em; text-wrap: balance">Ananta</h3><p style="margin: 0; font-size: 15px; color: #55555E">360° VR short film, [YEAR]</p><p style="margin: 0; font-size: 16px; line-height: 1.55; color: #55555E; max-width: 66ch">A story of a silent sweeper, told as a 360° short film.</p><div style="display: flex; flex-wrap: wrap; gap: 8px"><span style="padding: 5px 10px; font-size: 14px; background: #F3F3F5; border: 1px solid #CFCFD6">[ADD SOFTWARE]</span></div><div><a href="project.html" style="display: inline-flex; align-items: center; min-height: 44px; font-weight: 500; color: #B93A08; text-underline-offset: 4px">View project</a></div></li>
-<li class="card" data-kind="AR" style="min-width: 0; display: flex; flex-direction: column; gap: 10px"><div class="slot" style="width: 100%; aspect-ratio: 4 / 3; box-sizing: border-box; padding-top: 12px; display: flex; justify-content: center; align-items: flex-start; text-align: center; font-size: 13px; line-height: 1.3; color: #55555E; background-color: #E9E9ED; background-image: linear-gradient(to top right, transparent calc(50% - 0.6px), #BDBDC6 50%, transparent calc(50% + 0.6px)), linear-gradient(to bottom right, transparent calc(50% - 0.6px), #BDBDC6 50%, transparent calc(50% + 0.6px)); border: 1px solid #CFCFD6">Project image</div><h3 style="margin: 0; font-size: 22px; line-height: 1.25; font-family: 'Space Grotesk', sans-serif; font-weight: 600; letter-spacing: -0.02em; text-wrap: balance">AR Product Tags</h3><p style="margin: 0; font-size: 15px; color: #55555E">Mobile AR, 2024</p><p style="margin: 0; font-size: 16px; line-height: 1.55; color: #55555E; max-width: 66ch">Tags that let people explore Godrej Aerospace products from a phone.</p><div style="display: flex; flex-wrap: wrap; gap: 8px"><span style="padding: 5px 10px; font-size: 14px; background: #F3F3F5; border: 1px solid #CFCFD6">Adobe Aero</span><span style="padding: 5px 10px; font-size: 14px; background: #F3F3F5; border: 1px solid #CFCFD6">Unity</span></div><div><a href="project.html" style="display: inline-flex; align-items: center; min-height: 44px; font-weight: 500; color: #B93A08; text-underline-offset: 4px">View project</a></div></li>
-<li class="card" data-kind="VR" style="min-width: 0; display: flex; flex-direction: column; gap: 10px"><div class="slot" style="width: 100%; aspect-ratio: 4 / 3; box-sizing: border-box; padding-top: 12px; display: flex; justify-content: center; align-items: flex-start; text-align: center; font-size: 13px; line-height: 1.3; color: #55555E; background-color: #E9E9ED; background-image: linear-gradient(to top right, transparent calc(50% - 0.6px), #BDBDC6 50%, transparent calc(50% + 0.6px)), linear-gradient(to bottom right, transparent calc(50% - 0.6px), #BDBDC6 50%, transparent calc(50% + 0.6px)); border: 1px solid #CFCFD6">Project image</div><h3 style="margin: 0; font-size: 22px; line-height: 1.25; font-family: 'Space Grotesk', sans-serif; font-weight: 600; letter-spacing: -0.02em; text-wrap: balance">Godrej Metaverse</h3><p style="margin: 0; font-size: 15px; color: #55555E">Web and VR, 2024</p><p style="margin: 0; font-size: 16px; line-height: 1.55; color: #55555E; max-width: 66ch">A shared virtual space for Godrej Enterprise.</p><div style="display: flex; flex-wrap: wrap; gap: 8px"><span style="padding: 5px 10px; font-size: 14px; background: #F3F3F5; border: 1px solid #CFCFD6">[ADD SOFTWARE]</span></div><div><a href="project.html" style="display: inline-flex; align-items: center; min-height: 44px; font-weight: 500; color: #B93A08; text-underline-offset: 4px">View project</a></div></li>
-<li class="card" data-kind="MR" style="min-width: 0; display: flex; flex-direction: column; gap: 10px"><div class="slot" style="width: 100%; aspect-ratio: 4 / 3; box-sizing: border-box; padding-top: 12px; display: flex; justify-content: center; align-items: flex-start; text-align: center; font-size: 13px; line-height: 1.3; color: #55555E; background-color: #E9E9ED; background-image: linear-gradient(to top right, transparent calc(50% - 0.6px), #BDBDC6 50%, transparent calc(50% + 0.6px)), linear-gradient(to bottom right, transparent calc(50% - 0.6px), #BDBDC6 50%, transparent calc(50% + 0.6px)); border: 1px solid #CFCFD6">Project image</div><h3 style="margin: 0; font-size: 22px; line-height: 1.25; font-family: 'Space Grotesk', sans-serif; font-weight: 600; letter-spacing: -0.02em; text-wrap: balance">Phygital Interio</h3><p style="margin: 0; font-size: 15px; color: #55555E">Mixed reality, 2024</p><p style="margin: 0; font-size: 16px; line-height: 1.55; color: #55555E; max-width: 66ch">Furniture showrooms mixed with digital layers for Godrej Interio.</p><div style="display: flex; flex-wrap: wrap; gap: 8px"><span style="padding: 5px 10px; font-size: 14px; background: #F3F3F5; border: 1px solid #CFCFD6">[ADD SOFTWARE]</span></div><div><a href="project.html" style="display: inline-flex; align-items: center; min-height: 44px; font-weight: 500; color: #B93A08; text-underline-offset: 4px">View project</a></div></li>
-<li class="card" data-kind="UI" style="min-width: 0; display: flex; flex-direction: column; gap: 10px"><div class="slot" style="width: 100%; aspect-ratio: 4 / 3; box-sizing: border-box; padding-top: 12px; display: flex; justify-content: center; align-items: flex-start; text-align: center; font-size: 13px; line-height: 1.3; color: #55555E; background-color: #E9E9ED; background-image: linear-gradient(to top right, transparent calc(50% - 0.6px), #BDBDC6 50%, transparent calc(50% + 0.6px)), linear-gradient(to bottom right, transparent calc(50% - 0.6px), #BDBDC6 50%, transparent calc(50% + 0.6px)); border: 1px solid #CFCFD6">Project image</div><h3 style="margin: 0; font-size: 22px; line-height: 1.25; font-family: 'Space Grotesk', sans-serif; font-weight: 600; letter-spacing: -0.02em; text-wrap: balance">Micro Interaction</h3><p style="margin: 0; font-size: 15px; color: #55555E">Interaction design, [YEAR]</p><p style="margin: 0; font-size: 16px; line-height: 1.55; color: #55555E; max-width: 66ch">Small motion studies that make interfaces feel alive.</p><div style="display: flex; flex-wrap: wrap; gap: 8px"><span style="padding: 5px 10px; font-size: 14px; background: #F3F3F5; border: 1px solid #CFCFD6">After Effects</span></div><div><a href="project.html" style="display: inline-flex; align-items: center; min-height: 44px; font-weight: 500; color: #B93A08; text-underline-offset: 4px">View project</a></div></li>
-<li class="card" data-kind="3D" style="min-width: 0; display: flex; flex-direction: column; gap: 10px"><div class="slot" style="width: 100%; aspect-ratio: 4 / 3; box-sizing: border-box; padding-top: 12px; display: flex; justify-content: center; align-items: flex-start; text-align: center; font-size: 13px; line-height: 1.3; color: #55555E; background-color: #E9E9ED; background-image: linear-gradient(to top right, transparent calc(50% - 0.6px), #BDBDC6 50%, transparent calc(50% + 0.6px)), linear-gradient(to bottom right, transparent calc(50% - 0.6px), #BDBDC6 50%, transparent calc(50% + 0.6px)); border: 1px solid #CFCFD6">Project image</div><h3 style="margin: 0; font-size: 22px; line-height: 1.25; font-family: 'Space Grotesk', sans-serif; font-weight: 600; letter-spacing: -0.02em; text-wrap: balance">Modified F35B</h3><p style="margin: 0; font-size: 15px; color: #55555E">3D surface model, [YEAR]</p><p style="margin: 0; font-size: 16px; line-height: 1.55; color: #55555E; max-width: 66ch">A hard-surface model of a modified F-35B.</p><div style="display: flex; flex-wrap: wrap; gap: 8px"><span style="padding: 5px 10px; font-size: 14px; background: #F3F3F5; border: 1px solid #CFCFD6">Maya</span><span style="padding: 5px 10px; font-size: 14px; background: #F3F3F5; border: 1px solid #CFCFD6">Substance Painter</span></div><div><a href="project.html" style="display: inline-flex; align-items: center; min-height: 44px; font-weight: 500; color: #B93A08; text-underline-offset: 4px">View project</a></div></li>
-<li class="card" data-kind="3D" style="min-width: 0; display: flex; flex-direction: column; gap: 10px"><div class="slot" style="width: 100%; aspect-ratio: 4 / 3; box-sizing: border-box; padding-top: 12px; display: flex; justify-content: center; align-items: flex-start; text-align: center; font-size: 13px; line-height: 1.3; color: #55555E; background-color: #E9E9ED; background-image: linear-gradient(to top right, transparent calc(50% - 0.6px), #BDBDC6 50%, transparent calc(50% + 0.6px)), linear-gradient(to bottom right, transparent calc(50% - 0.6px), #BDBDC6 50%, transparent calc(50% + 0.6px)); border: 1px solid #CFCFD6">Project image</div><h3 style="margin: 0; font-size: 22px; line-height: 1.25; font-family: 'Space Grotesk', sans-serif; font-weight: 600; letter-spacing: -0.02em; text-wrap: balance">Game Characters</h3><p style="margin: 0; font-size: 15px; color: #55555E">Cartoon modelling, [YEAR]</p><p style="margin: 0; font-size: 16px; line-height: 1.55; color: #55555E; max-width: 66ch">Stylised characters, modelled, rigged and posed.</p><div style="display: flex; flex-wrap: wrap; gap: 8px"><span style="padding: 5px 10px; font-size: 14px; background: #F3F3F5; border: 1px solid #CFCFD6">Maya</span><span style="padding: 5px 10px; font-size: 14px; background: #F3F3F5; border: 1px solid #CFCFD6">Blender</span></div><div><a href="project.html" style="display: inline-flex; align-items: center; min-height: 44px; font-weight: 500; color: #B93A08; text-underline-offset: 4px">View project</a></div></li>
-<li class="card" data-kind="Film" style="min-width: 0; display: flex; flex-direction: column; gap: 10px"><div class="slot" style="width: 100%; aspect-ratio: 4 / 3; box-sizing: border-box; padding-top: 12px; display: flex; justify-content: center; align-items: flex-start; text-align: center; font-size: 13px; line-height: 1.3; color: #55555E; background-color: #E9E9ED; background-image: linear-gradient(to top right, transparent calc(50% - 0.6px), #BDBDC6 50%, transparent calc(50% + 0.6px)), linear-gradient(to bottom right, transparent calc(50% - 0.6px), #BDBDC6 50%, transparent calc(50% + 0.6px)); border: 1px solid #CFCFD6">Project image</div><h3 style="margin: 0; font-size: 22px; line-height: 1.25; font-family: 'Space Grotesk', sans-serif; font-weight: 600; letter-spacing: -0.02em; text-wrap: balance">Comfort Zone</h3><p style="margin: 0; font-size: 15px; color: #55555E">Animation pitch bible, [YEAR]</p><p style="margin: 0; font-size: 16px; line-height: 1.55; color: #55555E; max-width: 66ch">A pitch bible for an animated short about leaving your comfort zone.</p><div style="display: flex; flex-wrap: wrap; gap: 8px"><span style="padding: 5px 10px; font-size: 14px; background: #F3F3F5; border: 1px solid #CFCFD6">Photoshop</span><span style="padding: 5px 10px; font-size: 14px; background: #F3F3F5; border: 1px solid #CFCFD6">After Effects</span></div><div><a href="project.html" style="display: inline-flex; align-items: center; min-height: 44px; font-weight: 500; color: #B93A08; text-underline-offset: 4px">View project</a></div></li>
-<li class="card" data-kind="VR" style="min-width: 0; display: flex; flex-direction: column; gap: 10px"><div class="slot" style="width: 100%; aspect-ratio: 4 / 3; box-sizing: border-box; padding-top: 12px; display: flex; justify-content: center; align-items: flex-start; text-align: center; font-size: 13px; line-height: 1.3; color: #55555E; background-color: #E9E9ED; background-image: linear-gradient(to top right, transparent calc(50% - 0.6px), #BDBDC6 50%, transparent calc(50% + 0.6px)), linear-gradient(to bottom right, transparent calc(50% - 0.6px), #BDBDC6 50%, transparent calc(50% + 0.6px)); border: 1px solid #CFCFD6">Project image</div><h3 style="margin: 0; font-size: 22px; line-height: 1.25; font-family: 'Space Grotesk', sans-serif; font-weight: 600; letter-spacing: -0.02em; text-wrap: balance">Web VR Training</h3><p style="margin: 0; font-size: 15px; color: #55555E">Browser VR, 2024</p><p style="margin: 0; font-size: 16px; line-height: 1.55; color: #55555E; max-width: 66ch">Training that runs in the browser, no install needed.</p><div style="display: flex; flex-wrap: wrap; gap: 8px"><span style="padding: 5px 10px; font-size: 14px; background: #F3F3F5; border: 1px solid #CFCFD6">[ADD SOFTWARE]</span></div><div><a href="project.html" style="display: inline-flex; align-items: center; min-height: 44px; font-weight: 500; color: #B93A08; text-underline-offset: 4px">View project</a></div></li>
+<section style="position: relative; overflow: hidden"><div style="position: relative; max-width: 1200px; margin: 0 auto; padding: 0 clamp(20px, 4vw, 40px); box-sizing: border-box; padding-top: 56px; padding-bottom: 12px; display: flex; flex-direction: column; gap: 24px"><h1 style="margin: 0; font-size: clamp(42px, 6vw, 76px); line-height: 1.02; font-family: 'Space Grotesk', sans-serif; font-weight: 600; letter-spacing: -0.02em; text-wrap: balance">Projects</h1><p style="margin: 0; font-size: 20px; line-height: 1.55; color: #18181B; max-width: 66ch">XR, 3D and film work: the software, and the results on video.</p></div></section>
+<div class="filters"><div role="group" aria-label="Filter projects by type"><button type="button" class="chip" aria-pressed="{{ on.kAll }}" onClick="{{ pick.kAll }}">All</button><button type="button" class="chip" aria-pressed="{{ on.kVR }}" onClick="{{ pick.kVR }}">VR</button><button type="button" class="chip" aria-pressed="{{ on.kMR }}" onClick="{{ pick.kMR }}">MR</button><button type="button" class="chip" aria-pressed="{{ on.kAR }}" onClick="{{ pick.kAR }}">AR</button><button type="button" class="chip" aria-pressed="{{ on.k3D }}" onClick="{{ pick.k3D }}">3D</button><button type="button" class="chip" aria-pressed="{{ on.kResearch }}" onClick="{{ pick.kResearch }}">Research</button></div></div>
+<section style="background: #FFFFFF"><div style="max-width: 1200px; margin: 0 auto; padding: 0 clamp(20px, 4vw, 40px); box-sizing: border-box; padding-top: 48px; padding-bottom: clamp(48px, 6vw, 72px); display: flex; flex-direction: column; gap: 32px"><ul aria-label="All projects" style="list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(300px, 100%), 1fr)); gap: 48px 24px; align-items: start">
+<sc-if value="{{ show.kResearch }}" hint-placeholder-val="{{ true }}"><li style="min-width: 0; display: flex; flex-direction: column; gap: 10px"><img src="images/p25.jpg" alt="A farmhouse with an orange tiled roof in the Old Shimla game" width="914" height="686" style="display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover"><h3 style="margin: 0; font-size: 22px; line-height: 1.25; font-family: 'Space Grotesk', sans-serif; font-weight: 600; letter-spacing: -0.02em; text-wrap: balance">Old Shimla</h3><p style="margin: 0; font-size: 15px; color: #55555E">Tablet game, 2026</p><p style="margin: 0; font-size: 16px; line-height: 1.55; color: #55555E; max-width: 66ch">A farming game that turns attention tests into everyday farm jobs.</p><div style="display: flex; flex-wrap: wrap; gap: 8px"><span style="padding: 5px 10px; font-size: 14px; background: #F3F3F5; border: 1px solid #CFCFD6">Unity</span><span style="padding: 5px 10px; font-size: 14px; background: #F3F3F5; border: 1px solid #CFCFD6">Blender</span></div><div><a href="old-shimla.html" class="btn btn-accent">View project<svg class="ico" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12H19"></path><path d="M12 5L19 12L12 19"></path></svg></a></div></li></sc-if>
+<sc-if value="{{ show.kResearch }}" hint-placeholder-val="{{ true }}"><li style="min-width: 0; display: flex; flex-direction: column; gap: 10px"><img src="images/p40.jpg" alt="A PSLV rocket on its launch pad between two red and white towers" width="1012" height="759" style="display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover"><h3 style="margin: 0; font-size: 22px; line-height: 1.25; font-family: 'Space Grotesk', sans-serif; font-weight: 600; letter-spacing: -0.02em; text-wrap: balance">Orbital Launcher VR</h3><p style="margin: 0; font-size: 15px; color: #55555E">VR research, 2026</p><p style="margin: 0; font-size: 16px; line-height: 1.55; color: #55555E; max-width: 66ch">A multi-stage orbital launcher assembly simulation in VR.</p><div style="display: flex; flex-wrap: wrap; gap: 8px"><span style="padding: 5px 10px; font-size: 14px; background: #F3F3F5; border: 1px solid #CFCFD6">Unity</span><span style="padding: 5px 10px; font-size: 14px; background: #F3F3F5; border: 1px solid #CFCFD6">Blender</span></div><div><a href="orbital-launcher.html" class="btn btn-accent">View project<svg class="ico" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12H19"></path><path d="M12 5L19 12L12 19"></path></svg></a></div></li></sc-if>
+<sc-if value="{{ show.k3D }}" hint-placeholder-val="{{ true }}"><li style="min-width: 0; display: flex; flex-direction: column; gap: 10px"><img src="images/p02.jpg" alt="A wooden house glowing at dusk among purple flowers and pink trees" width="1050" height="787" style="display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover"><h3 style="margin: 0; font-size: 22px; line-height: 1.25; font-family: 'Space Grotesk', sans-serif; font-weight: 600; letter-spacing: -0.02em; text-wrap: balance">Whispers of the Butterfly</h3><p style="margin: 0; font-size: 15px; color: #55555E">Environment design, 2024</p><p style="margin: 0; font-size: 16px; line-height: 1.55; color: #55555E; max-width: 66ch">A dreamy, surreal world built from a story.</p><div style="display: flex; flex-wrap: wrap; gap: 8px"><span style="padding: 5px 10px; font-size: 14px; background: #F3F3F5; border: 1px solid #CFCFD6">Unreal Engine</span><span style="padding: 5px 10px; font-size: 14px; background: #F3F3F5; border: 1px solid #CFCFD6">Maya</span><span style="padding: 5px 10px; font-size: 14px; background: #F3F3F5; border: 1px solid #CFCFD6">Blender</span></div><div><a href="whispers-of-the-butterfly.html" class="btn btn-accent">View project<svg class="ico" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12H19"></path><path d="M12 5L19 12L12 19"></path></svg></a></div></li></sc-if>
+<sc-if value="{{ show.kVR }}" hint-placeholder-val="{{ true }}"><li style="min-width: 0; display: flex; flex-direction: column; gap: 10px"><img src="images/p10.jpg" alt="First-person view in VR, holding a red fire extinguisher in a corridor" width="960" height="720" style="display: block; width: 100%; height: auto"><h3 style="margin: 0; font-size: 22px; line-height: 1.25; font-family: 'Space Grotesk', sans-serif; font-weight: 600; letter-spacing: -0.02em; text-wrap: balance">VR Fire Training</h3><p style="margin: 0; font-size: 15px; color: #55555E">VR, 2024</p><p style="margin: 0; font-size: 16px; line-height: 1.55; color: #55555E; max-width: 66ch">Fire drills for Godrej &amp; Boyce Plant 13A, practised in VR instead of on the factory floor.</p><div style="display: flex; flex-wrap: wrap; gap: 8px"><span style="padding: 5px 10px; font-size: 14px; background: #F3F3F5; border: 1px solid #CFCFD6">Maya</span><span style="padding: 5px 10px; font-size: 14px; background: #F3F3F5; border: 1px solid #CFCFD6">Unity</span><span style="padding: 5px 10px; font-size: 14px; background: #F3F3F5; border: 1px solid #CFCFD6">C#</span></div><div><a href="vr-fire-training.html" class="btn btn-accent">View project<svg class="ico" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12H19"></path><path d="M12 5L19 12L12 19"></path></svg></a></div></li></sc-if>
+<sc-if value="{{ show.kAR }}" hint-placeholder-val="{{ true }}"><li style="min-width: 0; display: flex; flex-direction: column; gap: 10px"><img src="images/p77.png" alt="See-through 3D model of a Godrej Aerospace part, with the Godrej Aerospace logo" width="1280" height="720" style="display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; object-position: 8% 50%"><h3 style="margin: 0; font-size: 22px; line-height: 1.25; font-family: 'Space Grotesk', sans-serif; font-weight: 600; letter-spacing: -0.02em; text-wrap: balance">AR Product Tags</h3><p style="margin: 0; font-size: 15px; color: #55555E">Mobile AR, 2024</p><p style="margin: 0; font-size: 16px; line-height: 1.55; color: #55555E; max-width: 66ch">Tags that let people explore Godrej Aerospace products from a phone.</p><div style="display: flex; flex-wrap: wrap; gap: 8px"><span style="padding: 5px 10px; font-size: 14px; background: #F3F3F5; border: 1px solid #CFCFD6">Adobe Aero</span><span style="padding: 5px 10px; font-size: 14px; background: #F3F3F5; border: 1px solid #CFCFD6">Unity</span></div><div><a href="ar-product-tags.html" class="btn btn-accent">View project<svg class="ico" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12H19"></path><path d="M12 5L19 12L12 19"></path></svg></a></div></li></sc-if>
+<sc-if value="{{ show.kMR }}" hint-placeholder-val="{{ true }}"><li style="min-width: 0; display: flex; flex-direction: column; gap: 10px"><img src="images/p37.jpg" alt="Eggcellent Escape title art with chickens on a farm path" width="1328" height="996" style="display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover"><h3 style="margin: 0; font-size: 22px; line-height: 1.25; font-family: 'Space Grotesk', sans-serif; font-weight: 600; letter-spacing: -0.02em; text-wrap: balance">Eggcellent Escape</h3><p style="margin: 0; font-size: 15px; color: #55555E">Mixed reality game, 2024</p><p style="margin: 0; font-size: 16px; line-height: 1.55; color: #55555E; max-width: 66ch">A mixed reality game where you chase virtual chickens hiding around your real room.</p><div style="display: flex; flex-wrap: wrap; gap: 8px"><span style="padding: 5px 10px; font-size: 14px; background: #F3F3F5; border: 1px solid #CFCFD6">Unity</span><span style="padding: 5px 10px; font-size: 14px; background: #F3F3F5; border: 1px solid #CFCFD6">Maya</span><span style="padding: 5px 10px; font-size: 14px; background: #F3F3F5; border: 1px solid #CFCFD6">Blender</span><span style="padding: 5px 10px; font-size: 14px; background: #F3F3F5; border: 1px solid #CFCFD6">Premiere Pro</span></div><div><a href="eggcellent-escape.html" class="btn btn-accent">View project<svg class="ico" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12H19"></path><path d="M12 5L19 12L12 19"></path></svg></a></div></li></sc-if>
+<sc-if value="{{ show.kVR }}" hint-placeholder-val="{{ true }}"><li style="min-width: 0; display: flex; flex-direction: column; gap: 10px"><img src="images/p43.jpg" alt="Ananta film poster with a 360 degree view of the sweeper in a round courtyard" width="1328" height="996" style="display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover"><h3 style="margin: 0; font-size: 22px; line-height: 1.25; font-family: 'Space Grotesk', sans-serif; font-weight: 600; letter-spacing: -0.02em; text-wrap: balance">Ananta</h3><p style="margin: 0; font-size: 15px; color: #55555E">360° VR short film, 2024</p><p style="margin: 0; font-size: 16px; line-height: 1.55; color: #55555E; max-width: 66ch">A story of a silent sweeper, told as a 360° short film.</p><div style="display: flex; flex-wrap: wrap; gap: 8px"><span style="padding: 5px 10px; font-size: 14px; background: #F3F3F5; border: 1px solid #CFCFD6">Insta360</span><span style="padding: 5px 10px; font-size: 14px; background: #F3F3F5; border: 1px solid #CFCFD6">Premiere Pro</span><span style="padding: 5px 10px; font-size: 14px; background: #F3F3F5; border: 1px solid #CFCFD6">Reaper</span></div><div><a href="ananta.html" class="btn btn-accent">View project<svg class="ico" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12H19"></path><path d="M12 5L19 12L12 19"></path></svg></a></div></li></sc-if>
+<sc-if value="{{ show.kVR }}" hint-placeholder-val="{{ true }}"><li style="min-width: 0; display: flex; flex-direction: column; gap: 10px"><img src="images/p07.jpg" alt="A boy reaches up to a glowing galaxy in the night sky" width="1394" height="1046" style="display: block; width: 100%; height: auto"><h3 style="margin: 0; font-size: 22px; line-height: 1.25; font-family: 'Space Grotesk', sans-serif; font-weight: 600; letter-spacing: -0.02em; text-wrap: balance">Nakshatra</h3><p style="margin: 0; font-size: 15px; color: #55555E">VR experience, 2024</p><p style="margin: 0; font-size: 16px; line-height: 1.55; color: #55555E; max-width: 66ch">A VR experience under the night sky.</p><div style="display: flex; flex-wrap: wrap; gap: 8px"><span style="padding: 5px 10px; font-size: 14px; background: #F3F3F5; border: 1px solid #CFCFD6">Unity</span><span style="padding: 5px 10px; font-size: 14px; background: #F3F3F5; border: 1px solid #CFCFD6">Blender</span></div><div><a href="nakshatra.html" class="btn btn-accent">View project<svg class="ico" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12H19"></path><path d="M12 5L19 12L12 19"></path></svg></a></div></li></sc-if>
+<sc-if value="{{ show.kNew }}" hint-placeholder-val="{{ true }}"><li style="min-width: 0; display: flex; flex-direction: column; gap: 10px"><div class="yard" data-yard="" role="img" aria-label="Ants climbing and stacking black and grey cubes to build a new project"><svg data-blocks="" aria-hidden="true"></svg><canvas data-ants="" aria-hidden="true"></canvas><div data-crew="" aria-hidden="true" style="position: absolute; left: 0; top: 0; width: 100%; height: 0; pointer-events: none"><svg width="96" height="72" viewBox="-48 -36 96 72" style="position: absolute; left: -48px; top: -36px; overflow: visible; will-change: transform; visibility: hidden"><g fill="none" stroke="#18181B" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline data-leg="8,13,20,-1,0" points="8,-4 13,-14 20,-24"></polyline><polyline data-leg="8,13,20,1,0.5" points="8,4 13,14 20,24"></polyline><polyline data-leg="4,4,4,-1,0.5" points="4,-4 4,-14 4,-24"></polyline><polyline data-leg="4,4,4,1,0.0" points="4,4 4,14 4,24"></polyline><polyline data-leg="0,-6,-15,-1,0" points="0,-4 -6,-14 -15,-24"></polyline><polyline data-leg="0,-6,-15,1,0.5" points="0,4 -6,14 -15,24"></polyline><polyline points="25,-4 31,-10 40,-9"></polyline><polyline points="25,4 31,10 40,9"></polyline></g><circle cx="41" cy="-9" r="2.2" fill="#B93A08" stroke="none"></circle><circle cx="41" cy="9" r="2.2" fill="#B93A08" stroke="none"></circle><g fill="#18181B" stroke="#FFFFFF" stroke-width="1.5" stroke-linejoin="round"><circle cx="-19" cy="0" r="13"></circle><circle cx="-4" cy="0" r="3.6"></circle><path d="M5 -8.500 L13.500 0 L5 8.500 L-3.500 0Z"></path><path d="M10 0 L29 -12 L29 12Z"></path></g><circle cx="-19" cy="0" r="7" fill="none" stroke="#B93A08" stroke-width="2.6"></circle><circle cx="-19" cy="0" r="2" fill="#FFFFFF"></circle><circle cx="23.500" cy="-4.500" r="2.300" fill="#FFFFFF"></circle><circle cx="23.500" cy="4.500" r="2.300" fill="#FFFFFF"></circle></svg><svg width="96" height="72" viewBox="-48 -36 96 72" style="position: absolute; left: -48px; top: -36px; overflow: visible; will-change: transform; visibility: hidden"><g fill="none" stroke="#18181B" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline data-leg="8,13,20,-1,0" points="8,-4 13,-14 20,-24"></polyline><polyline data-leg="8,13,20,1,0.5" points="8,4 13,14 20,24"></polyline><polyline data-leg="4,4,4,-1,0.5" points="4,-4 4,-14 4,-24"></polyline><polyline data-leg="4,4,4,1,0.0" points="4,4 4,14 4,24"></polyline><polyline data-leg="0,-6,-15,-1,0" points="0,-4 -6,-14 -15,-24"></polyline><polyline data-leg="0,-6,-15,1,0.5" points="0,4 -6,14 -15,24"></polyline><polyline points="25,-4 31,-10 40,-9"></polyline><polyline points="25,4 31,10 40,9"></polyline></g><circle cx="41" cy="-9" r="2.2" fill="#B93A08" stroke="none"></circle><circle cx="41" cy="9" r="2.2" fill="#B93A08" stroke="none"></circle><g fill="#18181B" stroke="#FFFFFF" stroke-width="1.5" stroke-linejoin="round"><circle cx="-19" cy="0" r="13"></circle><circle cx="-4" cy="0" r="3.6"></circle><path d="M5 -8.500 L13.500 0 L5 8.500 L-3.500 0Z"></path><path d="M10 0 L29 -12 L29 12Z"></path></g><circle cx="-19" cy="0" r="7" fill="none" stroke="#B93A08" stroke-width="2.6"></circle><circle cx="-19" cy="0" r="2" fill="#FFFFFF"></circle><circle cx="23.500" cy="-4.500" r="2.300" fill="#FFFFFF"></circle><circle cx="23.500" cy="4.500" r="2.300" fill="#FFFFFF"></circle></svg><svg width="96" height="72" viewBox="-48 -36 96 72" style="position: absolute; left: -48px; top: -36px; overflow: visible; will-change: transform; visibility: hidden"><g fill="none" stroke="#18181B" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline data-leg="8,13,20,-1,0" points="8,-4 13,-14 20,-24"></polyline><polyline data-leg="8,13,20,1,0.5" points="8,4 13,14 20,24"></polyline><polyline data-leg="4,4,4,-1,0.5" points="4,-4 4,-14 4,-24"></polyline><polyline data-leg="4,4,4,1,0.0" points="4,4 4,14 4,24"></polyline><polyline data-leg="0,-6,-15,-1,0" points="0,-4 -6,-14 -15,-24"></polyline><polyline data-leg="0,-6,-15,1,0.5" points="0,4 -6,14 -15,24"></polyline><polyline points="25,-4 31,-10 40,-9"></polyline><polyline points="25,4 31,10 40,9"></polyline></g><circle cx="41" cy="-9" r="2.2" fill="#B93A08" stroke="none"></circle><circle cx="41" cy="9" r="2.2" fill="#B93A08" stroke="none"></circle><g fill="#18181B" stroke="#FFFFFF" stroke-width="1.5" stroke-linejoin="round"><circle cx="-19" cy="0" r="13"></circle><circle cx="-4" cy="0" r="3.6"></circle><path d="M5 -8.500 L13.500 0 L5 8.500 L-3.500 0Z"></path><path d="M10 0 L29 -12 L29 12Z"></path></g><circle cx="-19" cy="0" r="7" fill="none" stroke="#B93A08" stroke-width="2.6"></circle><circle cx="-19" cy="0" r="2" fill="#FFFFFF"></circle><circle cx="23.500" cy="-4.500" r="2.300" fill="#FFFFFF"></circle><circle cx="23.500" cy="4.500" r="2.300" fill="#FFFFFF"></circle></svg><svg width="96" height="72" viewBox="-48 -36 96 72" style="position: absolute; left: -48px; top: -36px; overflow: visible; will-change: transform; visibility: hidden"><g fill="none" stroke="#18181B" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline data-leg="8,13,20,-1,0" points="8,-4 13,-14 20,-24"></polyline><polyline data-leg="8,13,20,1,0.5" points="8,4 13,14 20,24"></polyline><polyline data-leg="4,4,4,-1,0.5" points="4,-4 4,-14 4,-24"></polyline><polyline data-leg="4,4,4,1,0.0" points="4,4 4,14 4,24"></polyline><polyline data-leg="0,-6,-15,-1,0" points="0,-4 -6,-14 -15,-24"></polyline><polyline data-leg="0,-6,-15,1,0.5" points="0,4 -6,14 -15,24"></polyline><polyline points="25,-4 31,-10 40,-9"></polyline><polyline points="25,4 31,10 40,9"></polyline></g><circle cx="41" cy="-9" r="2.2" fill="#B93A08" stroke="none"></circle><circle cx="41" cy="9" r="2.2" fill="#B93A08" stroke="none"></circle><g fill="#18181B" stroke="#FFFFFF" stroke-width="1.5" stroke-linejoin="round"><circle cx="-19" cy="0" r="13"></circle><circle cx="-4" cy="0" r="3.6"></circle><path d="M5 -8.500 L13.500 0 L5 8.500 L-3.500 0Z"></path><path d="M10 0 L29 -12 L29 12Z"></path></g><circle cx="-19" cy="0" r="7" fill="none" stroke="#B93A08" stroke-width="2.6"></circle><circle cx="-19" cy="0" r="2" fill="#FFFFFF"></circle><circle cx="23.500" cy="-4.500" r="2.300" fill="#FFFFFF"></circle><circle cx="23.500" cy="4.500" r="2.300" fill="#FFFFFF"></circle></svg><p class="antsay" data-yardsay="">We are working on a new project!</p></div></div><h3 style="margin: 0; font-size: 22px; line-height: 1.25; font-family: 'Space Grotesk', sans-serif; font-weight: 600; letter-spacing: -0.02em; text-wrap: balance">New project</h3><p style="margin: 0; font-size: 15px; color: #55555E">Coming next</p><p style="margin: 0; font-size: 16px; line-height: 1.55; color: #55555E; max-width: 66ch">The ants are still building it.</p></li></sc-if>
 </ul></div></section></main>
-<footer id="contact" style="background: #18181B; color: #FFFFFF"><div style="max-width: 1200px; margin: 0 auto; padding: 0 clamp(20px, 4vw, 40px); box-sizing: border-box; padding-top: 64px; padding-bottom: 40px; display: flex; flex-direction: column; gap: 32px">
-<h2 style="margin: 0; font-size: clamp(28px, 4vw, 48px); line-height: 1.12; font-family: 'Space Grotesk', sans-serif; font-weight: 600; letter-spacing: -0.02em; text-wrap: balance">Work with me on XR, games or research</h2><div style="display: flex; flex-wrap: wrap; gap: 12px"><a href="mailto:jubenbsty10@gmail.com" style="display: inline-flex; align-items: center; gap: 10px; min-height: 48px; box-sizing: border-box; padding: 0 18px; font-size: 16px; font-weight: 500; text-decoration: none; background: #FFFFFF; color: #18181B; border: 1px solid #FFFFFF">jubenbsty10@gmail.com</a><a href="https://www.linkedin.com/in/juben-basumatary-866a01215/" style="display: inline-flex; align-items: center; gap: 10px; min-height: 48px; box-sizing: border-box; padding: 0 18px; font-size: 16px; font-weight: 500; text-decoration: none; background: #FFFFFF; color: #18181B; border: 1px solid #FFFFFF"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" style="flex: none"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" fill="#18181B"></path></svg>LinkedIn</a><a href="https://www.behance.net/jubenbasumatary10" style="display: inline-flex; align-items: center; gap: 10px; min-height: 48px; box-sizing: border-box; padding: 0 18px; font-size: 16px; font-weight: 500; text-decoration: none; background: #FFFFFF; color: #18181B; border: 1px solid #FFFFFF"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" style="flex: none"><path d="M16.969 16.927a2.561 2.561 0 0 0 1.901.677 2.501 2.501 0 0 0 1.531-.475c.362-.235.636-.584.779-.99h2.585a5.091 5.091 0 0 1-1.9 2.896 5.292 5.292 0 0 1-3.091.88 5.839 5.839 0 0 1-2.284-.433 4.871 4.871 0 0 1-1.723-1.211 5.657 5.657 0 0 1-1.08-1.874 7.057 7.057 0 0 1-.383-2.393c-.005-.8.129-1.595.396-2.349a5.313 5.313 0 0 1 5.088-3.604 4.87 4.87 0 0 1 2.376.563c.661.362 1.231.87 1.668 1.485a6.2 6.2 0 0 1 .943 2.133c.194.821.263 1.666.205 2.508h-7.699c-.063.79.184 1.574.688 2.187ZM6.947 4.084a8.065 8.065 0 0 1 1.928.198 4.29 4.29 0 0 1 1.49.638c.418.303.748.711.958 1.182.241.579.357 1.203.341 1.83a3.506 3.506 0 0 1-.506 1.961 3.726 3.726 0 0 1-1.503 1.287 3.588 3.588 0 0 1 2.027 1.437c.464.747.697 1.615.67 2.494a4.593 4.593 0 0 1-.423 2.032 3.945 3.945 0 0 1-1.163 1.413 5.114 5.114 0 0 1-1.683.807 7.135 7.135 0 0 1-1.928.259H0V4.084h6.947Zm-.235 12.9c.308.004.616-.029.916-.099a2.18 2.18 0 0 0 .766-.332c.228-.158.411-.371.534-.619.142-.317.208-.663.191-1.009a2.08 2.08 0 0 0-.642-1.715 2.618 2.618 0 0 0-1.696-.505h-3.54v4.279h3.471Zm13.635-5.967a2.13 2.13 0 0 0-1.654-.619 2.336 2.336 0 0 0-1.163.259 2.474 2.474 0 0 0-.738.62 2.359 2.359 0 0 0-.396.792c-.074.239-.12.485-.137.734h4.769a3.239 3.239 0 0 0-.679-1.785l-.002-.001Zm-13.813-.648a2.254 2.254 0 0 0 1.423-.433c.399-.355.607-.88.56-1.413a1.916 1.916 0 0 0-.178-.891 1.298 1.298 0 0 0-.495-.533 1.851 1.851 0 0 0-.711-.274 3.966 3.966 0 0 0-.835-.073H3.241v3.631h3.293v-.014ZM21.62 5.122h-5.976v1.527h5.976V5.122Z" fill="#18181B"></path></svg>Behance</a><a href="https://www.iitd-gameslab.com/team/juben" aria-label="GAMES Lab profile" style="display: inline-flex; align-items: center; gap: 10px; min-height: 48px; box-sizing: border-box; padding: 0 18px; font-size: 16px; font-weight: 500; text-decoration: none; background: #FFFFFF; color: #18181B; border: 1px solid #FFFFFF"><svg width="96" height="30" viewBox="0 0 192 60" fill="none" aria-hidden="true" style="flex: none"><path d="M100.088 19.9254C100.088 18.1725 100.029 16.5747 100.11 14.9824C100.164 13.9296 99.8312 13.586 98.7562 13.5971C94.4191 13.6507 90.0801 13.658 85.7393 13.5952C84.5793 13.5786 84.2136 13.8797 84.2228 15.0859C84.2635 22.6444 84.2524 30.2048 84.2524 37.7633H86.9289V43.846H90.8042V35.8294H100.016V43.846H103.367V37.7633H106.442V19.9273H100.088V19.9254ZM99.8645 29.2794H90.8338V20.088H99.8645V29.2794Z" fill="#212121"></path><path d="M83.1833 15.1894C83.0964 16.5267 83.1408 17.8751 83.1537 19.3085C83.1593 19.6761 82.8619 19.9772 82.4924 19.9772H68.3488C67.9868 19.9772 67.6875 20.2727 67.6875 20.6385V36.8989C67.6875 37.2647 67.9849 37.5602 68.3488 37.5602H75.8335C76.1955 37.5602 76.4947 37.2647 76.4947 36.8989V32.8629C76.4947 32.4972 76.1973 32.2016 75.8335 32.2016H72.4476C72.0819 32.2016 71.7864 31.9061 71.7864 31.5403V26.6177C71.7864 26.252 72.0819 25.9564 72.4476 25.9564H82.485C82.8101 25.9564 83.0946 26.1928 83.1371 26.5143C83.1445 26.5752 83.15 26.638 83.15 26.6971C83.15 30.384 83.1389 34.0746 83.1371 37.7615H79.7513V43.9107C79.7513 43.9107 72.8411 43.9476 68.19 43.9403H68.1844C67.8335 43.9384 67.5582 43.6318 67.5582 43.279V38.6463C67.5582 38.2806 67.2627 37.985 66.897 37.985C65.253 37.9795 63.6903 37.961 62.1332 37.998C61.3149 38.0165 61.0286 37.7135 61.0323 36.9045C61.0507 29.394 61.0452 21.8798 61.0507 14.3693C61.0507 14.3379 61.0507 14.3028 61.0563 14.2677C61.0914 13.9536 61.3463 13.7117 61.664 13.6858C61.9725 13.6618 62.2809 13.6396 62.5931 13.6396C68.9436 13.6267 75.2941 13.6581 81.6427 13.5879C82.921 13.5713 83.2571 13.9777 83.1814 15.1857L83.1833 15.1894Z" fill="#212121"></path><path d="M140.191 21.0429C140.159 28.4204 140.172 35.7961 140.167 43.1736C140.167 43.386 140.108 43.5984 140.061 43.9014H133.63V20.1009H127.211V43.8977H120.666V20.0953H114.028V43.9125H110.52V37.7633H107.474C107.474 30.2343 107.485 22.7035 107.444 15.1745C107.439 14.0016 107.74 13.658 108.935 13.6636C116.715 13.7171 124.497 13.6913 132.276 13.6931C132.673 13.6931 133.068 13.7282 133.631 13.7541V19.9513C135.525 19.9513 137.252 19.9808 138.981 19.9402C139.795 19.9217 140.189 20.1046 140.187 21.0448L140.191 21.0429Z" fill="#212121"></path><path d="M184.125 24.9368V37.6877C182.449 37.6877 180.759 37.7412 179.078 37.6655C178.06 37.6193 177.739 37.9795 177.792 38.9714C177.863 40.3088 177.857 41.6535 177.77 42.989C177.748 43.3252 177.292 43.907 177.031 43.9107C172.901 43.9532 168.775 43.9532 164.587 43.9532V37.6175H177.619V31.4351H161.512V19.9329H167.833C167.833 18.1061 167.846 16.4288 167.827 14.7479C167.822 14.1107 167.849 13.6175 168.719 13.623C173.81 13.6452 178.903 13.6341 184.115 13.6341V19.9366H168.041V24.9368H184.125Z" fill="#212121"></path><path d="M160.232 13.7761V19.9585H147.871V25.0197H155.627V31.3351H147.861V37.5563H157.158V43.9493H150.052C148.111 43.9493 147.141 42.9568 147.141 40.9717V37.6986C145.514 37.6986 144.01 37.645 142.514 37.7207C141.507 37.7688 141.217 37.4233 141.223 36.424C141.26 29.2294 141.247 22.0329 141.239 14.8383C141.238 14.1641 141.228 13.6062 142.176 13.6118C148.076 13.6413 153.975 13.6395 159.877 13.6524C159.958 13.6524 160.041 13.7097 160.232 13.7761Z" fill="#212121"></path><path d="M55.4939 22.3691V23.1763L55.4662 31.9724L55.4532 36.6475C55.4385 41.9969 52.5994 46.9417 47.9871 49.6533L34.9092 57.3411C30.1861 60.1174 24.3343 60.1266 19.6038 57.3633L7.50312 50.2961C2.85569 47.5826 0 42.6064 0 37.2257V22.4854C0 17.077 2.88525 12.0805 7.56777 9.37624L20.2946 2.02828C24.9716 -0.67225 30.7329 -0.675943 35.4135 2.0172L47.9058 9.20816C52.6142 11.9161 55.5086 16.9385 55.4939 22.3691Z" fill="#212121"></path><path d="M46.6101 16.7039C43.7544 18.335 41.0261 19.8847 38.309 21.4474C35.2464 23.2077 32.1838 24.9681 29.136 26.7561C26.9952 28.0103 26.007 29.8704 26.0402 32.3918C26.1067 37.5582 26.4891 39.5846 26.4946 44.7529C26.4946 46.4338 27.3295 47.2539 28.9994 47.2558C37.0123 46.2601 37.2746 44.0491 37.6052 38.0126L48.9504 32.1646C48.9504 32.1646 48.9504 35.2715 48.9873 38.4135C49.0132 40.7002 47.9917 42.3774 46.0781 43.4894C41.9534 45.887 37.8287 48.2902 33.6338 50.564C30.2499 52.3982 26.7735 52.2837 23.4136 50.4125C19.3517 48.1498 15.336 45.8002 11.2834 43.5227C9.21085 42.359 8.19862 40.5949 8.18938 38.2638C8.16722 32.7649 8.18384 27.2659 8.18199 21.767C8.18199 19.2364 9.14067 17.3818 11.4792 16.0981C16.9818 13.0724 22.3958 9.88241 27.8356 6.7441C28.3418 6.45225 28.75 6.33219 29.3208 6.66468C34.9065 9.91381 40.5108 13.1315 46.1095 16.3604C46.2351 16.4324 46.3496 16.5266 46.6101 16.7076V16.7039Z" fill="#FAFAF7"></path><path d="M16.7084 37.5048C15.2306 37.5343 13.5867 35.883 13.5534 34.1836C13.5202 32.4842 14.6913 31.0841 16.169 31.0545C17.6467 31.025 18.8714 32.3789 18.9065 34.0783C18.9416 35.7777 18.1879 37.4752 16.7102 37.5048H16.7084Z" fill="#212121"></path></svg></a></div><div style="display: flex; flex-direction: column; gap: 4px; padding-top: 24px; border-top: 1px solid #55555E"><nav aria-label="Places I have studied and worked" style="display: flex; flex-wrap: wrap; gap: 12px"><a href="https://home.iitd.ac.in/" style="display: flex; align-items: center; box-sizing: border-box; gap: 10px; min-height: 48px; padding: 0 16px; font-size: 16px; font-weight: 500; line-height: 1.2; text-decoration: none; background: #FFFFFF; color: #18181B"><img src="images/iitd.png" alt="" style="flex: none; display: block; height: 32px; width: auto; filter: grayscale(1)">IIT Delhi</a><a href="https://www.iitj.ac.in/" style="display: flex; align-items: center; box-sizing: border-box; gap: 10px; min-height: 48px; padding: 0 16px; font-size: 16px; font-weight: 500; line-height: 1.2; text-decoration: none; background: #FFFFFF; color: #18181B"><img src="images/iitj.png" alt="" style="flex: none; display: block; height: 32px; width: auto; filter: brightness(0)">IIT Jodhpur</a><a href="https://www.cit.ac.in/" style="display: flex; align-items: center; box-sizing: border-box; gap: 10px; min-height: 48px; padding: 0 16px; font-size: 16px; font-weight: 500; line-height: 1.2; text-decoration: none; background: #FFFFFF; color: #18181B"><img src="images/cit.png" alt="" style="flex: none; display: block; height: 32px; width: auto; filter: grayscale(1)">CIT Kokrajhar</a><a href="https://www.dituniversity.edu.in/" aria-label="DIT University" style="display: flex; align-items: center; box-sizing: border-box; gap: 10px; min-height: 48px; padding: 0 16px; font-size: 16px; font-weight: 500; line-height: 1.2; text-decoration: none; background: #FFFFFF; color: #18181B"><svg width="47" height="24" viewBox="192 119 230 118" aria-hidden="true" style="flex: none"><path d="M305.993,121.239h114.15V235.39l-32.658-32.659c.39-.4.77-.813,1.14-1.232l9.577,4.207a48.312,48.312,0,0,0,2.919-4.227l-7.468-7.191q.873-1.623,1.588-3.331l10.412.9a47.882,47.882,0,0,0,1.4-4.942l-9.388-4.409c.2-1.2.345-2.425.428-3.664l10.154-2.493a48.669,48.669,0,0,0-.258-5.13l-10.308-1.156q-.3-1.833-.769-3.608l8.812-5.624a48.8,48.8,0,0,0-1.9-4.776L393.7,158.278c-.58-1.087-1.214-2.146-1.892-3.164l6.535-8.166a47.200,47.200,0,0,0-3.331-3.908l-8.883,5.362q-1.344-1.263-2.800-2.389l3.564-9.835a47.864,47.864,0,0,0-4.410-2.631l-6.681,7.925c-1.119-.507-2.258-.964-3.430-1.362l.211-10.447a48.024,48.024,0,0,0-5.022-1.073l-3.781,9.660q-1.816-.182-3.680-.184l-3.161-9.971a47.528,47.528,0,0,0-5.100.6l-.475,10.356c-1.206.279-2.389.618-3.549,1.009l-6.200-8.415a47.940,47.940,0,0,0-4.636,2.209l2.884,9.959q-1.569.979-3.034,2.100l-8.578-5.983c-.572.5-1.220,1.100-1.855,1.709Z" fill="#6E6E76" fill-rule="evenodd"></path><path d="M302.374,160.891h74.092v8.95H345.575v51.632H334.129V169.841H302.374Zm-19.362,0h11.444v60.582H283.012Zm-35.889,51.631q13.6,0,13.6-7.4V177.415q0-7.575-13.6-7.574H205.647v42.681ZM194.2,160.891h52.921q25.046,0,25.044,16.524v27.707q0,16.352-25.044,16.351H194.2Z" fill="#1a1a1a"></path></svg>University</a><a href="https://www.desmania.com/" aria-label="DESMANIA Design" style="display: flex; align-items: center; box-sizing: border-box; gap: 10px; min-height: 48px; padding: 0 16px; font-size: 16px; font-weight: 500; line-height: 1.2; text-decoration: none; background: #FFFFFF; color: #18181B"><svg width="16" height="26" viewBox="0 0 142 236" aria-hidden="true" style="flex: none"><g transform="translate(0.000000,236.000000) scale(0.100000,-0.100000)" fill="#18181B" stroke="none"> <path d="M623 2133 c-106 -89 -102 -82 -101 -189 0 -52 2 -94 4 -94 1 0 27 26 56 57 29 31 88 93 130 137 l78 81 -38 32 c-20 18 -42 33 -49 33 -6 0 -42 -26 -80 -57z"></path> <path d="M836 1988 c-20 -24 -100 -107 -177 -185 l-139 -142 0 -90 0 -90 40 -12 40 -12 98 95 c166 162 293 282 305 290 9 6 7 17 -8 43 -34 58 -99 145 -110 145 -6 0 -28 -19 -49 -42z"></path> <path d="M1070 1597 c-19 -18 -80 -72 -135 -122 -55 -49 -119 -108 -143 -130 l-42 -40 12 -57 c31 -145 -62 -303 -199 -339 l-43 -11 0 -164 c0 -90 3 -164 8 -164 6 0 83 63 234 193 20 18 121 104 223 192 l187 160 -6 145 c-5 133 -33 319 -53 354 -7 12 -15 9 -43 -17z"></path> <path d="M402 1455 c-121 -38 -194 -137 -194 -265 -1 -150 116 -280 251 -280 21 0 21 4 21 280 0 315 7 292 -78 265z"></path> <path d="M822 576 l-302 -304 0 -46 c0 -25 4 -46 8 -46 5 0 33 9 63 19 182 64 332 207 438 417 38 75 105 253 98 261 -2 1 -139 -134 -305 -301z"></path> </g></svg>DESMANIA</a><a href="https://www.godrejenterprises.com/" aria-label="Godrej &amp; Boyce" style="display: flex; align-items: center; box-sizing: border-box; gap: 10px; min-height: 48px; padding: 0 16px; font-size: 16px; font-weight: 500; line-height: 1.2; text-decoration: none; background: #FFFFFF; color: #18181B"><img src="images/godrej.png" alt="" style="flex: none; display: block; height: 34px; width: auto; filter: grayscale(1)"></a><a href="https://www.iffcokisan.com/" aria-label="IFFCO Kisan" style="display: flex; align-items: center; box-sizing: border-box; gap: 10px; min-height: 48px; padding: 0 16px; font-size: 16px; font-weight: 500; line-height: 1.2; text-decoration: none; background: #FFFFFF; color: #18181B"><img src="images/iffco.png" alt="" style="flex: none; display: block; height: 30px; width: auto; filter: grayscale(1)"></a></nav></div><p style="margin: 0; font-size: 14px; color: #C9C9D1">© 2026 Juben Basumatary, New Delhi</p></div></footer>
-<div class="lift" role="group" aria-label="Go back up"><button type="button" aria-label="Back to the top" title="Back to the top" data-top><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h14M12 20V9M6.5 14.500L12 9l5.500 5.500"></path></svg>Top</button><button type="button" aria-label="Up one section" title="Up one section" data-up><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 15l7-7 7 7"></path></svg>Up</button></div></div>
+<div data-nap="" aria-hidden="true" style="position: fixed; left: 0; top: 0; width: 0; height: 0; z-index: 3; pointer-events: none"></div>
+
+<footer id="contact" style="background: #18181B; color: #FFFFFF"><div style="max-width: 1200px; margin: 0 auto; padding: 0 clamp(20px, 4vw, 40px); box-sizing: border-box; padding-top: 64px; padding-bottom: 40px; display: flex; flex-direction: column; gap: 32px; text-align: center">
+<h2 style="margin: 0; font-size: clamp(28px, 4vw, 48px); line-height: 1.12; font-family: 'Space Grotesk', sans-serif; font-weight: 600; letter-spacing: -0.02em; text-wrap: balance">Work with me on XR, games or research</h2><div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 12px"><a href="mailto:iitdjuben@gmail.com" title="iitdjuben@gmail.com" class="tile" style="display: inline-flex; flex: 1 1 auto; justify-content: center; align-items: center; gap: 10px; min-height: 48px; box-sizing: border-box; padding: 0 18px; font-size: 16px; font-weight: 500; text-decoration: none"><svg class="ico" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4H20C21.1 4 22 4.9 22 6V18C22 19.1 21.1 20 20 20H4C2.9 20 2 19.1 2 18V6C2 4.9 2.9 4 4 4Z"></path><path d="M22 6L12 13L2 6"></path></svg>Connect with me</a><a href="https://www.linkedin.com/in/juben-basumatary-866a01215/" class="tile" style="display: inline-flex; flex: 1 1 auto; justify-content: center; align-items: center; gap: 10px; min-height: 48px; box-sizing: border-box; padding: 0 18px; font-size: 16px; font-weight: 500; text-decoration: none"><svg class="mark" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" style="flex: none"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" fill="#18181B"></path></svg>LinkedIn</a><a href="https://www.behance.net/jubenbasumatary10" class="tile" style="display: inline-flex; flex: 1 1 auto; justify-content: center; align-items: center; gap: 10px; min-height: 48px; box-sizing: border-box; padding: 0 18px; font-size: 16px; font-weight: 500; text-decoration: none"><svg class="mark" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" style="flex: none"><path d="M16.969 16.927a2.561 2.561 0 0 0 1.901.677 2.501 2.501 0 0 0 1.531-.475c.362-.235.636-.584.779-.99h2.585a5.091 5.091 0 0 1-1.9 2.896 5.292 5.292 0 0 1-3.091.88 5.839 5.839 0 0 1-2.284-.433 4.871 4.871 0 0 1-1.723-1.211 5.657 5.657 0 0 1-1.08-1.874 7.057 7.057 0 0 1-.383-2.393c-.005-.8.129-1.595.396-2.349a5.313 5.313 0 0 1 5.088-3.604 4.87 4.87 0 0 1 2.376.563c.661.362 1.231.87 1.668 1.485a6.2 6.2 0 0 1 .943 2.133c.194.821.263 1.666.205 2.508h-7.699c-.063.79.184 1.574.688 2.187ZM6.947 4.084a8.065 8.065 0 0 1 1.928.198 4.29 4.29 0 0 1 1.49.638c.418.303.748.711.958 1.182.241.579.357 1.203.341 1.83a3.506 3.506 0 0 1-.506 1.961 3.726 3.726 0 0 1-1.503 1.287 3.588 3.588 0 0 1 2.027 1.437c.464.747.697 1.615.67 2.494a4.593 4.593 0 0 1-.423 2.032 3.945 3.945 0 0 1-1.163 1.413 5.114 5.114 0 0 1-1.683.807 7.135 7.135 0 0 1-1.928.259H0V4.084h6.947Zm-.235 12.9c.308.004.616-.029.916-.099a2.18 2.18 0 0 0 .766-.332c.228-.158.411-.371.534-.619.142-.317.208-.663.191-1.009a2.08 2.08 0 0 0-.642-1.715 2.618 2.618 0 0 0-1.696-.505h-3.54v4.279h3.471Zm13.635-5.967a2.13 2.13 0 0 0-1.654-.619 2.336 2.336 0 0 0-1.163.259 2.474 2.474 0 0 0-.738.62 2.359 2.359 0 0 0-.396.792c-.074.239-.12.485-.137.734h4.769a3.239 3.239 0 0 0-.679-1.785l-.002-.001Zm-13.813-.648a2.254 2.254 0 0 0 1.423-.433c.399-.355.607-.88.56-1.413a1.916 1.916 0 0 0-.178-.891 1.298 1.298 0 0 0-.495-.533 1.851 1.851 0 0 0-.711-.274 3.966 3.966 0 0 0-.835-.073H3.241v3.631h3.293v-.014ZM21.62 5.122h-5.976v1.527h5.976V5.122Z" fill="#18181B"></path></svg>Behance</a><a href="https://www.iitd-gameslab.com/team/juben" aria-label="GAMES Lab profile" class="tile" style="display: inline-flex; flex: 1 1 auto; justify-content: center; align-items: center; gap: 10px; min-height: 48px; box-sizing: border-box; padding: 0 18px; font-size: 16px; font-weight: 500; text-decoration: none"><svg class="mark" width="96" height="30" viewBox="0 0 192 60" fill="none" aria-hidden="true" style="flex: none"><path d="M100.088 19.9254C100.088 18.1725 100.029 16.5747 100.11 14.9824C100.164 13.9296 99.8312 13.586 98.7562 13.5971C94.4191 13.6507 90.0801 13.658 85.7393 13.5952C84.5793 13.5786 84.2136 13.8797 84.2228 15.0859C84.2635 22.6444 84.2524 30.2048 84.2524 37.7633H86.9289V43.846H90.8042V35.8294H100.016V43.846H103.367V37.7633H106.442V19.9273H100.088V19.9254ZM99.8645 29.2794H90.8338V20.088H99.8645V29.2794Z" fill="#212121"></path><path d="M83.1833 15.1894C83.0964 16.5267 83.1408 17.8751 83.1537 19.3085C83.1593 19.6761 82.8619 19.9772 82.4924 19.9772H68.3488C67.9868 19.9772 67.6875 20.2727 67.6875 20.6385V36.8989C67.6875 37.2647 67.9849 37.5602 68.3488 37.5602H75.8335C76.1955 37.5602 76.4947 37.2647 76.4947 36.8989V32.8629C76.4947 32.4972 76.1973 32.2016 75.8335 32.2016H72.4476C72.0819 32.2016 71.7864 31.9061 71.7864 31.5403V26.6177C71.7864 26.252 72.0819 25.9564 72.4476 25.9564H82.485C82.8101 25.9564 83.0946 26.1928 83.1371 26.5143C83.1445 26.5752 83.15 26.638 83.15 26.6971C83.15 30.384 83.1389 34.0746 83.1371 37.7615H79.7513V43.9107C79.7513 43.9107 72.8411 43.9476 68.19 43.9403H68.1844C67.8335 43.9384 67.5582 43.6318 67.5582 43.279V38.6463C67.5582 38.2806 67.2627 37.985 66.897 37.985C65.253 37.9795 63.6903 37.961 62.1332 37.998C61.3149 38.0165 61.0286 37.7135 61.0323 36.9045C61.0507 29.394 61.0452 21.8798 61.0507 14.3693C61.0507 14.3379 61.0507 14.3028 61.0563 14.2677C61.0914 13.9536 61.3463 13.7117 61.664 13.6858C61.9725 13.6618 62.2809 13.6396 62.5931 13.6396C68.9436 13.6267 75.2941 13.6581 81.6427 13.5879C82.921 13.5713 83.2571 13.9777 83.1814 15.1857L83.1833 15.1894Z" fill="#212121"></path><path d="M140.191 21.0429C140.159 28.4204 140.172 35.7961 140.167 43.1736C140.167 43.386 140.108 43.5984 140.061 43.9014H133.63V20.1009H127.211V43.8977H120.666V20.0953H114.028V43.9125H110.52V37.7633H107.474C107.474 30.2343 107.485 22.7035 107.444 15.1745C107.439 14.0016 107.74 13.658 108.935 13.6636C116.715 13.7171 124.497 13.6913 132.276 13.6931C132.673 13.6931 133.068 13.7282 133.631 13.7541V19.9513C135.525 19.9513 137.252 19.9808 138.981 19.9402C139.795 19.9217 140.189 20.1046 140.187 21.0448L140.191 21.0429Z" fill="#212121"></path><path d="M184.125 24.9368V37.6877C182.449 37.6877 180.759 37.7412 179.078 37.6655C178.06 37.6193 177.739 37.9795 177.792 38.9714C177.863 40.3088 177.857 41.6535 177.77 42.989C177.748 43.3252 177.292 43.907 177.031 43.9107C172.901 43.9532 168.775 43.9532 164.587 43.9532V37.6175H177.619V31.4351H161.512V19.9329H167.833C167.833 18.1061 167.846 16.4288 167.827 14.7479C167.822 14.1107 167.849 13.6175 168.719 13.623C173.81 13.6452 178.903 13.6341 184.115 13.6341V19.9366H168.041V24.9368H184.125Z" fill="#212121"></path><path d="M160.232 13.7761V19.9585H147.871V25.0197H155.627V31.3351H147.861V37.5563H157.158V43.9493H150.052C148.111 43.9493 147.141 42.9568 147.141 40.9717V37.6986C145.514 37.6986 144.01 37.645 142.514 37.7207C141.507 37.7688 141.217 37.4233 141.223 36.424C141.26 29.2294 141.247 22.0329 141.239 14.8383C141.238 14.1641 141.228 13.6062 142.176 13.6118C148.076 13.6413 153.975 13.6395 159.877 13.6524C159.958 13.6524 160.041 13.7097 160.232 13.7761Z" fill="#212121"></path><path d="M55.4939 22.3691V23.1763L55.4662 31.9724L55.4532 36.6475C55.4385 41.9969 52.5994 46.9417 47.9871 49.6533L34.9092 57.3411C30.1861 60.1174 24.3343 60.1266 19.6038 57.3633L7.50312 50.2961C2.85569 47.5826 0 42.6064 0 37.2257V22.4854C0 17.077 2.88525 12.0805 7.56777 9.37624L20.2946 2.02828C24.9716 -0.67225 30.7329 -0.675943 35.4135 2.0172L47.9058 9.20816C52.6142 11.9161 55.5086 16.9385 55.4939 22.3691Z" fill="#212121"></path><path d="M46.6101 16.7039C43.7544 18.335 41.0261 19.8847 38.309 21.4474C35.2464 23.2077 32.1838 24.9681 29.136 26.7561C26.9952 28.0103 26.007 29.8704 26.0402 32.3918C26.1067 37.5582 26.4891 39.5846 26.4946 44.7529C26.4946 46.4338 27.3295 47.2539 28.9994 47.2558C37.0123 46.2601 37.2746 44.0491 37.6052 38.0126L48.9504 32.1646C48.9504 32.1646 48.9504 35.2715 48.9873 38.4135C49.0132 40.7002 47.9917 42.3774 46.0781 43.4894C41.9534 45.887 37.8287 48.2902 33.6338 50.564C30.2499 52.3982 26.7735 52.2837 23.4136 50.4125C19.3517 48.1498 15.336 45.8002 11.2834 43.5227C9.21085 42.359 8.19862 40.5949 8.18938 38.2638C8.16722 32.7649 8.18384 27.2659 8.18199 21.767C8.18199 19.2364 9.14067 17.3818 11.4792 16.0981C16.9818 13.0724 22.3958 9.88241 27.8356 6.7441C28.3418 6.45225 28.75 6.33219 29.3208 6.66468C34.9065 9.91381 40.5108 13.1315 46.1095 16.3604C46.2351 16.4324 46.3496 16.5266 46.6101 16.7076V16.7039Z" fill="#FAFAF7"></path><path d="M16.7084 37.5048C15.2306 37.5343 13.5867 35.883 13.5534 34.1836C13.5202 32.4842 14.6913 31.0841 16.169 31.0545C17.6467 31.025 18.8714 32.3789 18.9065 34.0783C18.9416 35.7777 18.1879 37.4752 16.7102 37.5048H16.7084Z" fill="#212121"></path></svg></a></div><div style="display: flex; flex-direction: column; gap: 4px; padding-top: 24px; border-top: 1px solid #55555E"><nav aria-label="Places I have studied and worked" style="display: flex; flex-wrap: wrap; gap: 12px"><a href="https://home.iitd.ac.in/" class="tile" style="display: flex; flex: 1 1 auto; justify-content: center; align-items: center; box-sizing: border-box; gap: 10px; min-height: 48px; padding: 0 16px; font-size: 16px; font-weight: 500; line-height: 1.2; text-decoration: none"><img class="mark" src="images/p64.png" alt="" style="flex: none; display: block; height: 32px; width: auto">IIT Delhi</a><a href="https://www.iitj.ac.in/" class="tile" style="display: flex; flex: 1 1 auto; justify-content: center; align-items: center; box-sizing: border-box; gap: 10px; min-height: 48px; padding: 0 16px; font-size: 16px; font-weight: 500; line-height: 1.2; text-decoration: none"><img class="mark mark-solid" src="images/p78.png" alt="" style="flex: none; display: block; height: 32px; width: auto">IIT Jodhpur</a><a href="https://www.cit.ac.in/" class="tile" style="display: flex; flex: 1 1 auto; justify-content: center; align-items: center; box-sizing: border-box; gap: 10px; min-height: 48px; padding: 0 16px; font-size: 16px; font-weight: 500; line-height: 1.2; text-decoration: none"><img class="mark" src="images/p15.png" alt="" style="flex: none; display: block; height: 32px; width: auto">CIT Kokrajhar</a><a href="https://www.dituniversity.edu.in/" aria-label="DIT University" class="tile" style="display: flex; flex: 1 1 auto; justify-content: center; align-items: center; box-sizing: border-box; gap: 10px; min-height: 48px; padding: 0 16px; font-size: 16px; font-weight: 500; line-height: 1.2; text-decoration: none"><svg class="mark" width="47" height="24" viewBox="192 119 230 118" aria-hidden="true" style="flex: none"><path d="M305.993,121.239h114.15V235.39l-32.658-32.659c.39-.4.77-.813,1.14-1.232l9.577,4.207a48.312,48.312,0,0,0,2.919-4.227l-7.468-7.191q.873-1.623,1.588-3.331l10.412.9a47.882,47.882,0,0,0,1.4-4.942l-9.388-4.409c.2-1.2.345-2.425.428-3.664l10.154-2.493a48.669,48.669,0,0,0-.258-5.13l-10.308-1.156q-.3-1.833-.769-3.608l8.812-5.624a48.8,48.8,0,0,0-1.9-4.776L393.7,158.278c-.58-1.087-1.214-2.146-1.892-3.164l6.535-8.166a47.200,47.200,0,0,0-3.331-3.908l-8.883,5.362q-1.344-1.263-2.800-2.389l3.564-9.835a47.864,47.864,0,0,0-4.410-2.631l-6.681,7.925c-1.119-.507-2.258-.964-3.430-1.362l.211-10.447a48.024,48.024,0,0,0-5.022-1.073l-3.781,9.660q-1.816-.182-3.680-.184l-3.161-9.971a47.528,47.528,0,0,0-5.100.6l-.475,10.356c-1.206.279-2.389.618-3.549,1.009l-6.200-8.415a47.940,47.940,0,0,0-4.636,2.209l2.884,9.959q-1.569.979-3.034,2.100l-8.578-5.983c-.572.5-1.220,1.100-1.855,1.709Z" fill="#6E6E76" fill-rule="evenodd"></path><path d="M302.374,160.891h74.092v8.95H345.575v51.632H334.129V169.841H302.374Zm-19.362,0h11.444v60.582H283.012Zm-35.889,51.631q13.6,0,13.6-7.4V177.415q0-7.575-13.6-7.574H205.647v42.681ZM194.2,160.891h52.921q25.046,0,25.044,16.524v27.707q0,16.352-25.044,16.351H194.2Z" fill="#1a1a1a"></path></svg>University</a><a href="https://www.desmania.com/" aria-label="DESMANIA Design" class="tile" style="display: flex; flex: 1 1 auto; justify-content: center; align-items: center; box-sizing: border-box; gap: 10px; min-height: 48px; padding: 0 16px; font-size: 16px; font-weight: 500; line-height: 1.2; text-decoration: none"><svg class="mark" width="16" height="26" viewBox="0 0 142 236" aria-hidden="true" style="flex: none"><g transform="translate(0.000000,236.000000) scale(0.100000,-0.100000)" fill="#18181B" stroke="none"> <path d="M623 2133 c-106 -89 -102 -82 -101 -189 0 -52 2 -94 4 -94 1 0 27 26 56 57 29 31 88 93 130 137 l78 81 -38 32 c-20 18 -42 33 -49 33 -6 0 -42 -26 -80 -57z"></path> <path d="M836 1988 c-20 -24 -100 -107 -177 -185 l-139 -142 0 -90 0 -90 40 -12 40 -12 98 95 c166 162 293 282 305 290 9 6 7 17 -8 43 -34 58 -99 145 -110 145 -6 0 -28 -19 -49 -42z"></path> <path d="M1070 1597 c-19 -18 -80 -72 -135 -122 -55 -49 -119 -108 -143 -130 l-42 -40 12 -57 c31 -145 -62 -303 -199 -339 l-43 -11 0 -164 c0 -90 3 -164 8 -164 6 0 83 63 234 193 20 18 121 104 223 192 l187 160 -6 145 c-5 133 -33 319 -53 354 -7 12 -15 9 -43 -17z"></path> <path d="M402 1455 c-121 -38 -194 -137 -194 -265 -1 -150 116 -280 251 -280 21 0 21 4 21 280 0 315 7 292 -78 265z"></path> <path d="M822 576 l-302 -304 0 -46 c0 -25 4 -46 8 -46 5 0 33 9 63 19 182 64 332 207 438 417 38 75 105 253 98 261 -2 1 -139 -134 -305 -301z"></path> </g></svg>DESMANIA</a><a href="https://www.godrejenterprises.com/" aria-label="Godrej &amp; Boyce" class="tile" style="display: flex; flex: 1 1 auto; justify-content: center; align-items: center; box-sizing: border-box; gap: 10px; min-height: 48px; padding: 0 16px; font-size: 16px; font-weight: 500; line-height: 1.2; text-decoration: none"><img class="mark" src="images/p17.png" alt="" style="flex: none; display: block; height: 34px; width: auto"></a><a href="https://www.iffcokisan.com/" aria-label="IFFCO Kisan" class="tile" style="display: flex; flex: 1 1 auto; justify-content: center; align-items: center; box-sizing: border-box; gap: 10px; min-height: 48px; padding: 0 16px; font-size: 16px; font-weight: 500; line-height: 1.2; text-decoration: none"><img class="mark" src="images/p74.png" alt="" style="flex: none; display: block; height: 30px; width: auto"></a></nav></div><p style="margin: 0; font-size: 14px; color: #C9C9D1">© 2026 Juben Basumatary, New Delhi</p></div></footer>
+<div ref="{{ lift.box }}" class="lift" role="group" aria-label="Go back up" style="position: fixed; right: 16px; bottom: 24px; z-index: 5; display: flex; flex-direction: column; gap: 6px; opacity: {{ lift.fade }}; visibility: {{ lift.seen }}"><button type="button" aria-label="Back to the top" title="Back to the top" onClick="{{ lift.top }}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h14M12 20V9M6.5 14.500L12 9l5.500 5.500"></path></svg>Top</button><button type="button" aria-label="Up one section" title="Up one section" onClick="{{ lift.up }}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 15l7-7 7 7"></path></svg>Up</button></div></div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview": {"width": 1280, "height": 2413}}'>
+class Component extends DCLogic {
+  constructor(props) { super(props); this.state = { f: 'All' };
+  }
+  componentDidMount() {
+    this.watchScroll();
+    this.startYard();
+  }
+  componentWillUnmount() { this.unwatchScroll(); cancelAnimationFrame(this.yardFrame); }
+  // The building site at the end: ants climb the blocks and stack a new project out of cubes, drawn in 2.5D
+  startYard() {
+    this.calm = window.matchMedia('(prefers-reduced-motion: reduce)');
+    let last = performance.now();
+    const tick = (now) => {
+      this.yardFrame = requestAnimationFrame(tick);
+      const dt = Math.min(now - last, 50);
+      last = now;
+      if (!this.liftBox) return;
+      const off = this.nap(dt), box = this.liftBox.parentNode.querySelector('[data-yard]');
+      if (!off) this.build(dt / 1000);
+      else if (box && (!this.yard || this.yard.box !== box)) { this.yardSetup(box); this.yard.all.forEach((o) => this.yardShow(o, true)); }   // asleep: just the finished cubes
+    };
+    this.yardFrame = requestAnimationFrame(tick);
+  }
+  // how high each stack gets; always lower towards the reader, so nothing is hidden
+  yardPlan(k) {
+    return [
+      ['543211', '432210', '322100', '221000', '110000', '100000'],
+      ['553311', '543110', '332100', '311100', '110000', '100000'],
+      ['443210', '433210', '332210', '222110', '111100', '000000'],
+    ][k % 3].map((row) => [...row].map(Number));
+  }
+  yardSetup(box) {
+    const svg = box.querySelector('[data-blocks]'), layer = box.querySelector('[data-crew]'), W = box.clientWidth, small = W < 600;
+    svg.textContent = ''; svg.setAttribute('viewBox', `0 0 ${W} ${box.clientHeight}`);
+    const y = this.yard = { box, svg, layer, W, small, U: small ? 18 : 34, H: small ? 20 : 37, ox: W / 2, oy: small ? 130 : 212, round: (this.yard && this.yard.round) || 0, rest: 0, talk: 0, word: -1 };
+    y.flat = (p) => [y.ox + (p[0] - p[1]) * y.U, y.oy + (p[0] + p[1]) * y.U / 2 - p[2] * y.H];
+    const NS = 'http://www.w3.org/2000/svg', U = y.U, V = U / 2, H = y.H;
+    y.make = (parent) => {
+      const g = document.createElementNS(NS, 'g');
+      [`M0 ${-V - H / 2}L${U} ${-H / 2}L0 ${V - H / 2}L${-U} ${-H / 2}Z`, `M${-U} ${-H / 2}L0 ${V - H / 2}L0 ${V + H / 2}L${-U} ${H / 2}Z`, `M${U} ${-H / 2}L0 ${V - H / 2}L0 ${V + H / 2}L${U} ${H / 2}Z`].forEach((d) => {
+        const f = document.createElementNS(NS, 'path');
+        f.setAttribute('d', d); f.setAttribute('stroke', '#FFFFFF'); f.setAttribute('stroke-width', small ? 1 : 1.5); f.setAttribute('stroke-linejoin', 'round');
+        g.append(f);
+      });
+      parent.append(g);
+      return g;
+    };
+    const INK = [['#4B4B54', '#18181B', '#2C2C32'], ['#C9C9D1', '#85858F', '#A6A6B0'], ['#EDEDF1', '#BDBDC6', '#D6D6DC']];
+    y.paint = (g, c) => [...g.children].forEach((f, n) => f.setAttribute('fill', INK[c][n]));
+    y.put = (g, p, k) => { const q = y.flat(p); g.setAttribute('transform', `translate(${q[0].toFixed(1)} ${q[1].toFixed(1)}) scale(${k.toFixed(3)})`); };
+    // the ground plan, then spare cubes on both sides
+    const plan = document.createElementNS(NS, 'path');
+    plan.setAttribute('d', 'M' + [[0, 0, 0], [6, 0, 0], [6, 6, 0], [0, 6, 0]].map((p) => y.flat(p).join(' ')).join('L') + 'Z');
+    plan.setAttribute('fill', '#FFFFFF'); plan.setAttribute('stroke', '#A1A1AA'); plan.setAttribute('stroke-dasharray', '5 5');
+    svg.append(plan);
+    const spare = small ? [] : [[12, -3, 0, 1], [13, -3, 0, 0], [12, -2, 0, 2], [12, -3, 1, 2], [-3, 12, 0, 0], [-2, 12, 0, 1], [-3, 13, 0, 2], [-3, 12, 1, 1]];
+    spare.forEach(([a, b, c, ink]) => { const g = y.make(svg); y.paint(g, ink); y.put(g, [a + 0.5, b + 0.5, c + 0.5], 1); });
+    y.wall = document.createElementNS(NS, 'g'); y.hands = document.createElementNS(NS, 'g');
+    svg.append(y.wall, y.hands);
+    const homes = small ? [[7.6, -0.9], [8.2, 1]] : [[10, -1.8], [11.2, -0.2], [9, 0.3]];
+    y.ants = [...layer.querySelectorAll('svg')].map((el, n) => {
+      const side = n % 2, i = n >> 1, h = homes[i];
+      if (!h) { el.style.visibility = 'hidden'; return null; }
+      const at = side ? [h[1], h[0], 0] : [h[0], h[1], 0], load = y.make(y.hands);
+      load.style.opacity = 0;
+      return { el, load, side, turn: 6.75 + i * 0.95, home: at, p: at.slice(), n: [0, 0, 1], d: side ? [0, -1, 0] : [-1, 0, 0], m: null, legs: [...el.querySelectorAll('[data-leg]')], step: n * 0.3, wait: 0.3 + n * 0.5, road: [], job: null, mode: 'home', stuck: 0 };
+    }).filter(Boolean);
+    this.yardRound(0.5);
+    if (!y.box.dataset.on) {
+      y.box.dataset.on = '1';
+      const near = (e) => { const q = this.yard; if (q) { const b = q.box.getBoundingClientRect(); q.point = [e.clientX - b.left, e.clientY - b.top]; q.seen = 3; } };
+      ['pointerenter', 'pointermove', 'pointerdown'].forEach((t) => y.box.addEventListener(t, near, { passive: true }));
+      y.box.addEventListener('pointerleave', () => { if (this.yard) this.yard.seen = Math.min(this.yard.seen || 0, 1.2); });
+    }
+  }
+  // a new set of cubes, part of it already standing
+  yardRound(part) {
+    const y = this.yard, plan = this.yardPlan(y.round), all = [];
+    y.wall.textContent = '';
+    plan.forEach((row, a) => row.forEach((h, b) => { for (let c = 0; c < h; c++) all.push({ a, b, c, ink: [0, 1, 2, 1, 0, 1, 2][(a * 3 + b * 5 + c * 4 + y.round) % 7], on: false, who: null }); }));
+    all.sort((p, q) => p.a + p.b + p.c - q.a - q.b - q.c || p.c - q.c);
+    all.forEach((o) => { o.g = y.make(y.wall); y.paint(o.g, o.ink); y.put(o.g, [o.a + 0.5, o.b + 0.5, o.c + 0.5], 1); o.g.style.transition = 'opacity .25s'; });
+    all.forEach((o, n) => this.yardShow(o, n < all.length * part));
+    y.all = all; y.phase = 'build';
+  }
+  yardShow(o, on) { o.on = on; o.g.style.opacity = on ? 1 : 0; }
+  yardHigh(a, b) { let h = 0; this.yard.all.forEach((o) => { if (o.on && o.a === a && o.b === b) h++; }); return h; }
+  // the next cube this ant can bring without crossing another ant's way
+  yardJob(ant) {
+    const y = this.yard, busy = new Set();
+    y.ants.forEach((o) => { if (o.lane) o.lane.forEach((k) => busy.add(k)); });
+    const has = (a, b, c) => a < 0 || b < 0 || c < 0 || y.all.some((o) => o.on && o.a === a && o.b === b && o.c === c);
+    // two ants from one side: one at a time on the ground, and never on neighbouring rows
+    const mates = y.ants.filter((o) => o !== ant && o.side === ant.side && o.mode !== 'home');
+    if (mates.some((o) => o.p[o.side] > 5.4)) return false;
+    let best = null, low = 1e9;
+    y.all.forEach((o) => {
+      if (o.on || o.who || !has(o.a - 1, o.b, o.c) || !has(o.a, o.b - 1, o.c) || !has(o.a, o.b, o.c - 1)) return;
+      const lane = [];
+      for (let k = ant.side ? o.b : o.a; k < 6; k++) lane.push(ant.side ? o.a + '.' + k : k + '.' + o.b);
+      if (lane.some((k) => busy.has(k)) || mates.some((m) => m.job && Math.abs((ant.side ? m.job.a - o.a : m.job.b - o.b)) < 2) || mates.some((m) => m.lane && !m.job)) return;
+      const cost = Math.random() * 3 - o.c * 0.8;   // high places first: more climbing to see
+      if (cost < low) { low = cost; best = { o, lane }; }
+    });
+    if (!best) return false;
+    const { o, lane } = best, s = ant.side, P = (k, w, z) => (s ? [w, k, z] : [k, w, z]), up = [0, 0, 1], out = P(1, 0, 0);
+    const w = (s ? o.a : o.b) + 0.5, goal = s ? o.b : o.a, road = [[P(ant.turn, w, 0), up]];
+    let z = 0;
+    for (let k = 5; k >= goal; k--) {
+      const h = s ? this.yardHigh(o.a, k) : this.yardHigh(k, o.b);
+      if (k === goal && h - z < 0.5) { road.push([P(k + 1.5, w, z), up]); break; }
+      if (h > z) { road.push([P(k + 1, w, z), up], [P(k + 1, w, k === goal ? h - 0.3 : h), out]); z = h; }
+    }
+    ant.job = o; o.who = ant; ant.lane = lane; ant.road = road; ant.back = [ant.home, ...road.slice(0, -1).map((q) => q[0])].map((q, k) => [q, road[k][1]]); ant.mode = 'go';
+    y.paint(ant.load, o.ink); ant.load.style.opacity = 1;
+    return true;
+  }
+  // the ants in 2.5D: round bodies above the ground, legs with high knees, and a shadow
+  yardAnts() {
+    const y = this.yard, can = y.box.querySelector('[data-ants]'), R = Math.min(window.devicePixelRatio || 1, 2), W = y.W, T = y.box.clientHeight;
+    if (can.width !== Math.round(W * R)) { can.width = Math.round(W * R); can.height = Math.round(T * R); }
+    const g = can.getContext('2d'), k = y.small ? 1 / 50 : 1 / 62, px = k * y.U * 1.2;
+    g.setTransform(R, 0, 0, R, 0, 0); g.clearRect(0, 0, W, T); g.lineCap = g.lineJoin = 'round';
+    [...y.ants].sort((a, b) => a.p[0] + a.p[1] + a.p[2] - b.p[0] - b.p[1] - b.p[2]).forEach((a) => {
+      const d = a.sd || a.d, n = a.sn || a.n, c = [n[1] * d[2] - n[2] * d[1], n[2] * d[0] - n[0] * d[2], n[0] * d[1] - n[1] * d[0]];
+      const at = (u, v, h) => a.p.map((q, i) => q + (d[i] * u + c[i] * v + n[i] * h) * k), P = (u, v, h) => y.flat(at(u, v, h)), deep = (u, v, h) => at(u, v, h).reduce((t, q) => t + q, 0);
+      const line = (pts, ink, w) => { g.strokeStyle = ink; g.lineWidth = w; g.beginPath(); pts.forEach((q, i) => (i ? g.lineTo(q[0], q[1]) : g.moveTo(q[0], q[1]))); g.stroke(); };
+      const ring = (u, h, ru, rv) => { g.beginPath(); for (let i = 0; i < 24; i++) { const q = P(u + Math.cos(i * 0.2618) * ru, Math.sin(i * 0.2618) * rv, h); i ? g.lineTo(q[0], q[1]) : g.moveTo(q[0], q[1]); } g.closePath(); };
+      g.fillStyle = 'rgba(24,24,27,.26)'; ring(-3, 0, 33, 13); g.fill();
+      const bob = 12 + Math.sin(a.step * Math.PI * 4) * 0.7, parts = [];
+      a.legs.forEach((leg) => {
+        const [hx, kx, fx, sd, half] = leg.dataset.leg.split(',').map(Number), p = (a.step + half) % 1, up = p >= 0.5;
+        const w = up ? -6.5 + 26 * (p - 0.5) : 6.5 - 26 * p, rise = up ? Math.sin((p - 0.5) * Math.PI * 2) * 6 : 0;
+        const pts = [P(hx, sd * 4, bob), P(kx + w * 0.4, sd * 14, bob + 12 + rise * 0.6), P(fx + w, sd * 25, rise)];
+        parts.push({ z: deep(kx, sd * 14, 0) - 0.02, pts, w: 2.6 });
+      });
+      [-1, 1].forEach((v) => parts.push({ z: deep(30, v * 6, bob), pts: [P(24, v * 4, bob + 5), P(31, v * 9, bob + 15), P(41, v * 10, bob + 10)], w: 1.8, tip: true }));
+      [[-20, bob + 3, 14], [-4, bob, 6], [6, bob + 1, 7], [20, bob + 2, 9.5]].forEach(([u, h, size]) => parts.push({ z: deep(u, 0, h), u, h, size }));
+      parts.sort((p, q) => p.z - q.z);
+      // a light edge first, so a black ant can be seen on a black cube
+      parts.forEach((p) => { if (p.pts) line(p.pts, 'rgba(255,255,255,.75)', Math.max(2, p.w * px + 1.4)); else { const q = P(p.u, 0, p.h); g.fillStyle = '#FFFFFF'; g.beginPath(); g.arc(q[0], q[1], p.size * px + 1, 0, 7); g.fill(); } });
+      parts.forEach((p) => {
+        if (p.pts) {
+          line(p.pts, '#18181B', Math.max(1.1, p.w * px));
+          if (p.tip) { g.fillStyle = '#B93A08'; g.beginPath(); g.arc(p.pts[2][0], p.pts[2][1], Math.max(1.2, 2.6 * px), 0, 7); g.fill(); }
+          return;
+        }
+        const q = P(p.u, 0, p.h), z = p.size * px, big = p.size === 14, shade = g.createRadialGradient(q[0] - z * 0.35, q[1] - z * 0.45, z * 0.05, q[0], q[1], z);
+        (big ? [[0, '#FFB08A'], [0.3, '#DD5A22'], [0.75, '#A83305'], [1, '#6B2104']] : [[0, '#A1A1AA'], [0.35, '#4B4B54'], [1, '#18181B']]).forEach(([o, ink]) => shade.addColorStop(o, ink));
+        g.fillStyle = shade; g.beginPath(); g.arc(q[0], q[1], z, 0, 7); g.fill();
+        if (big) [-6, 3].forEach((u) => { const r = Math.sqrt(196 - u * u) * 0.98, pts = []; for (let i = -8; i <= 8; i++) { const t = i * 0.17; pts.push(P(p.u + u, Math.sin(t) * r, p.h + Math.cos(t) * r)); } line(pts, '#18181B', Math.max(1, 3 * px)); });
+      });
+    });
+  }
+  build(s) {
+    const box = this.liftBox.parentNode.querySelector('[data-yard]');
+    if (!box) return;
+    if (!this.yard || this.yard.box !== box || Math.abs(this.yard.W - box.clientWidth) > 1) this.yardSetup(box);
+    const y = this.yard, r = box.getBoundingClientRect(), still = this.calm.matches;
+    if (r.bottom < 0 || r.top > window.innerHeight) return;
+    if (!still) {
+      if (y.phase === 'build' && y.all.every((o) => o.on) && y.ants.every((a) => a.mode === 'home')) { y.phase = 'ready'; y.rest = 5; }
+      else if (y.phase === 'ready' && (y.rest -= s) <= 0) { y.phase = 'clear'; y.rest = 0; }
+      else if (y.phase === 'clear' && (y.rest -= s) <= 0) {
+        // packed away from the top, then the next one starts
+        const o = [...y.all].reverse().find((q) => q.on);
+        if (o) { this.yardShow(o, false); y.rest = 0.045; } else { y.round++; this.yardRound(0.12); }
+      }
+    }
+    // point at the site: the nearest ant tells what is going on
+    const bubble = y.layer.querySelector('[data-yardsay]');
+    y.seen = (y.seen || 0) - s; y.talk -= s;
+    if (y.seen > 0 && y.point && y.talk <= 0) {
+      const LINES = ['We are working on a new project!', 'Shhh!! It’s a secret project!', 'Careful, human! Cubes are falling!', 'Come back soon to see the new project!', 'One more cube... and one more...'];
+      let far = 1e9;
+      y.ants.forEach((a) => { const q = y.flat(a.p), l = Math.hypot(q[0] - y.point[0], q[1] - y.point[1]); if (l < far) { far = l; y.speaker = a; } });
+      y.word = (y.word + 1) % LINES.length; bubble.textContent = LINES[y.word]; y.talk = 3.6;
+    }
+    const talking = y.talk > 0.5 && y.seen > 0 && y.speaker;
+    bubble.toggleAttribute('data-on', !!talking);
+    y.ants.forEach((a, n) => {
+      const len = (v) => Math.hypot(v[0], v[1], v[2]), here = y.flat(a.p);
+      let go = 0;
+      if (still) { if (!a.set) { a.set = true; const o = y.all.filter((q) => q.on)[n * 4 + 3]; if (n < 3 && o) a.p = [o.a + 0.5, o.b + 0.5, this.yardHigh(o.a, o.b)]; } }
+      else if (a.mode === 'home') {
+        a.wait -= s;
+        if (a.wait <= 0 && y.phase === 'build' && !this.yardJob(a)) a.wait = 0.4 + Math.random() * 0.5;
+      } else if (a.mode === 'drop') {
+        a.wait -= s;
+        if (a.wait <= 0) { this.yardShow(a.job, true); a.load.style.opacity = 0; a.job.who = null; a.job = null; a.mode = 'back'; a.road = a.back.slice().reverse(); }
+      } else {
+        const [to, face] = a.road[0], v = to.map((q, k) => q - a.p[k]), left = len(v);
+        // on the wall it faces out, on top and on the ground it faces up
+        if (a.n.some((q, k) => q !== face[k]) && left > 0.001) { a.n = face; a.d = v.map((q) => q / left); }
+        // wait for an ant in front, but never for ever
+        const ahead = y.ants.some((o) => { if (o === a) return false; const q = y.flat(o.p), t = y.flat(a.p.map((c, k) => c + a.d[k])), dx = q[0] - here[0], dy = q[1] - here[1]; return Math.hypot(dx, dy) < y.U * 1.25 && dx * (t[0] - here[0]) + dy * (t[1] - here[1]) > 0 && (o.mode !== 'go' || n > y.ants.indexOf(o)); });
+        const queue = a.mode === 'back' && a.p[a.side] > 5 && a.p[a.side] < 6.4 && y.ants.some((o) => o !== a && o.side === a.side && o.mode === 'go' && o.p[o.side] > 5.4);
+        a.stuck = ahead ? a.stuck + s : Math.max(0, a.stuck - s * 2);
+        if (left > 0.001) {
+          // turn on the spot first, then walk
+          const want = v.map((q) => q / left), dot = Math.max(-1, Math.min(1, want.reduce((t, q, k) => t + q * a.d[k], 0))), angle = Math.acos(dot);
+          if (angle > 0.02) {
+            const cross = (p, q) => [p[1] * q[2] - p[2] * q[1], p[2] * q[0] - p[0] * q[2], p[0] * q[1] - p[1] * q[0]], side = cross(a.n, a.d);
+            const way = side.reduce((t, q, k) => t + q * want[k], 0) >= 0 ? 1 : -1, by = Math.min(angle, 6 * s) * way;
+            a.d = angle <= 6 * s ? want : a.d.map((q, k) => q * Math.cos(by) + side[k] * Math.sin(by));
+            go = 0.5 * s;
+          }
+          if (angle < 0.6 && !queue && !(ahead && a.stuck < 1.6) && !(talking && a === y.speaker)) {
+            go = Math.min(left, (a.mode === 'go' ? 1.45 : 1.9) * s);
+            a.p = a.p.map((q, k) => q + want[k] * go);
+          }
+        }
+        if (left <= 0.002 || go >= left) {
+          a.p = to.slice(); a.road.shift();
+          if (!a.road.length) {
+            if (a.mode === 'go') { a.mode = 'drop'; a.wait = 0.55; } else { a.mode = 'home'; a.wait = 0.3 + Math.random() * 0.6; a.lane = null; }
+          } else if (a.mode === 'back' && a.p[2] === 0 && a.road.length === 1) a.lane = null;
+        }
+      }
+      // its nose and its back turn softly when it goes round an edge
+      const ease = Math.min(1, s * 12), k = y.small ? 1 / 50 : 1 / 62;
+      a.sd = a.sd ? a.sd.map((q, i) => q + (a.d[i] - q) * ease) : a.d.slice();
+      a.sn = a.sn ? a.sn.map((q, i) => q + (a.n[i] - q) * ease) : a.n.slice();
+      const at = y.flat(a.p);
+      a.el.style.visibility = 'visible';
+      a.el.style.transform = `translate(${at[0].toFixed(1)}px,${at[1].toFixed(1)}px) scale(0.4)`;   // only a place holder: the real ant is drawn below
+      if (a.job) {
+        const hold = a.p.map((q, i) => q + a.d[i] * 0.72 + a.n[i] * 0.62), t = a.mode === 'drop' ? Math.max(0, Math.min(1, 1 - a.wait / 0.55)) : 0, e = t * t * (3 - 2 * t);
+        const end = [a.job.a + 0.5, a.job.b + 0.5, a.job.c + 0.5];
+        y.put(a.load, hold.map((q, i) => q + (end[i] - q) * e + (i === 2 ? Math.sin(e * Math.PI) * 0.5 : 0)), 0.42 + 0.58 * e);
+      }
+      if (go) {
+        a.step = (a.step + go / k / 26) % 1;
+      }
+    });
+    this.yardAnts();
+    if (talking) {
+      const q = y.flat(y.speaker.p), w = bubble.offsetWidth, x = Math.max(0, Math.min(y.W - w, q[0] - w / 2));
+      bubble.style.setProperty('--tail', Math.max(16, Math.min(w - 16, q[0] - x)).toFixed(0) + 'px');
+      bubble.style.transform = `translate(${x.toFixed(1)}px,${(q[1] - bubble.offsetHeight - (y.small ? 20 : 28)).toFixed(1)}px)`;
+    }
+  }
+  // The button next to the menu: it sends all the ants to bed, or wakes them up. True while they are in bed
+  nap(dt) {
+    const root = this.liftBox && this.liftBox.parentNode, btn = root && root.querySelector('.antbtn'), layer = root && root.querySelector('[data-nap]');
+    if (!btn || !layer) return false;
+    if (btn !== this.napBtn) {
+      this.napBtn = btn;
+      let off = false;
+      try { off = sessionStorage.getItem('ants-sleep') === '1'; } catch (e) { /* no storage here: the ants are awake */ }
+      this.bed = { mode: 'awake', list: [], time: 0 };
+      btn.addEventListener('click', () => this.napSwitch(this.bed.mode === 'awake' || this.bed.mode === 'wake'));
+      if (off) { this.bed.mode = 'sleep'; this.napRoom(true); }
+    }
+    const z = this.bed, s = Math.min(dt, 50) / 1000, still = this.calm.matches;
+    if (!z.list.length && !z.talk) { if (z.mode === 'bed') z.mode = 'sleep'; return z.mode !== 'awake'; }
+    z.time += Math.min(dt, 400) / 1000;
+    const b = btn.getBoundingClientRect(), bx = b.left + b.width / 2, by = Math.max(0, b.top + b.height / 2);
+    z.list = z.list.filter((a) => {
+      a.wait -= s;
+      if (a.wait > 0) return true;
+      const tx = a.home ? bx : a.tx, ty = a.home ? by : a.ty, dx = tx - a.x, dy = ty - a.y, left = Math.hypot(dx, dy);
+      let go = 0;
+      if (still) { a.x = tx; a.y = ty; }
+      else if (left > 3) {
+        const aim = Math.atan2(dy, dx) + (left > 60 ? Math.sin(z.time * 9 + a.step * 6) * 0.18 : 0), swing = Math.atan2(Math.sin(aim - a.dir), Math.cos(aim - a.dir));
+        a.dir += Math.max(-12 * s, Math.min(12 * s, swing));
+        go = Math.min(left, a.pace * s);
+        a.x += Math.cos(aim) * go; a.y += Math.sin(aim) * go;
+      } else a.there = true;
+      if (still) a.there = true;
+      const size = a.size * (a.home ? Math.max(0.3, Math.min(1, left / 50)) : 1);
+      a.el.style.transform = `translate(${a.x.toFixed(1)}px,${a.y.toFixed(1)}px) rotate(${(a.dir * 180 / Math.PI).toFixed(1)}deg) scale(${size.toFixed(3)})`;
+      a.el.style.visibility = 'visible';
+      if (go) {
+        a.step = (a.step + Math.min(go / a.size / 26, 0.21)) % 1;
+        a.legs.forEach((leg) => {
+          const [hx, kx, fx, sd, half] = leg.dataset.leg.split(',').map(Number);
+          const p = (a.step + half) % 1, up = p >= 0.5, m = up ? -6.5 + 26 * (p - 0.5) : 6.5 - 26 * p, rise = up ? Math.sin((p - 0.5) * Math.PI * 2) * 3 : 0;
+          leg.setAttribute('points', `${hx},${sd * 4} ${(kx + m * 0.5).toFixed(1)},${(sd * (14 - rise)).toFixed(1)} ${(fx + m).toFixed(1)},${(sd * (24 - rise)).toFixed(1)}`);
+        });
+      }
+      if (a.there && (a.home || a.off)) { a.el.remove(); return false; }
+      if (a.there && a.bubble && z.time > a.talk) {
+        const w = a.bubble.offsetWidth, x = Math.max(6, Math.min(document.documentElement.clientWidth - w - 6, a.x - w / 2));
+        a.bubble.style.setProperty('--tail', Math.max(16, Math.min(w - 16, a.x - x)).toFixed(0) + 'px');
+        a.bubble.style.transform = `translate(${x.toFixed(1)}px,${(a.y + 24).toFixed(1)}px)`;
+        a.bubble.setAttribute('data-on', '');
+      }
+      return true;
+    });
+    if (z.mode === 'bed') {
+      // from under the button: a thank you, then good night
+      const say = z.time < 0.9 ? '' : z.time < 3.6 ? 'Thank you, kind human!' : z.time < 5.8 ? 'Good night! Zzz...' : null;
+      if (say) {
+        const p = z.talk;
+        if (p.textContent !== say) p.textContent = say;
+        const W = document.documentElement.clientWidth, w = p.offsetWidth, x = Math.max(6, Math.min(W - w - 6, bx - w / 2));
+        p.style.setProperty('--tail', Math.max(16, Math.min(w - 16, bx - x)).toFixed(0) + 'px');
+        p.style.transform = `translate(${x.toFixed(1)}px,${(Math.max(b.bottom, root.querySelector('.topbar').getBoundingClientRect().bottom) + 12).toFixed(1)}px)`;
+        p.setAttribute('data-on', '');
+      } else if (say === null && z.talk) { z.talk.remove(); z.talk = null; }
+    }
+    if (z.mode === 'wake' && z.time > z.end) {
+      // off to work: they run away to the sides, and the real work starts again
+      z.mode = 'awake'; z.talk = null;
+      const W = document.documentElement.clientWidth;
+      z.list.forEach((a, n) => { a.bubble.remove(); a.bubble = null; a.off = true; a.there = false; a.pace = 330; a.wait = n * 0.07; a.tx = a.x < W / 2 ? -50 : W + 50; a.ty = a.y + 60 + (n % 3) * 50; });
+      this.napRoom(false);
+    }
+    return z.mode !== 'awake';
+  }
+  napBubble() {
+    const p = document.createElement('p');
+    p.className = 'antsay'; p.setAttribute('data-under', '');
+    this.napBtn.closest('.topbar').parentNode.querySelector('[data-nap]').append(p);
+    return p;
+  }
+  // what the page looks like without ants: nothing half open, nothing half built
+  napRoom(off) {
+    const root = this.liftBox.parentNode, btn = this.napBtn, job = this.site;
+    root.toggleAttribute('data-asleep', off);
+    btn.querySelector('[data-word]').textContent = btn.dataset[off ? 'wake' : 'rest'];
+    btn.setAttribute('aria-label', off ? 'Wake the ants up' : 'Let the ants sleep');
+    if (job) job.ants.forEach((a, n) => { if (a.job) a.job.who = null; a.job = null; a.mode = 'in'; a.wait = 0.4 + n * 0.7; a.el.style.visibility = 'hidden'; });
+    const y = this.yard;
+    if (y) {
+      y.ants.forEach((a) => { if (a.job) a.job.who = null; a.job = null; a.lane = null; a.road = []; a.mode = 'home'; a.p = a.home.slice(); a.n = [0, 0, 1]; a.d = a.side ? [0, -1, 0] : [-1, 0, 0]; a.m = null; a.load.style.opacity = 0; a.wait = 0.5 + Math.random() * 2; });
+      if (off) { y.all.forEach((o) => this.yardShow(o, true)); y.phase = 'build'; }
+      y.talk = 0; y.seen = 0;
+    }
+  }
+  napSwitch(off) {
+    const z = this.bed, root = this.liftBox.parentNode, layer = root.querySelector('[data-nap]'), W = document.documentElement.clientWidth, H = window.innerHeight;
+    try { sessionStorage.setItem('ants-sleep', off ? '1' : '0'); } catch (e) { /* fine */ }
+    const b = this.napBtn.getBoundingClientRect(), bx = b.left + b.width / 2, by = Math.max(0, b.top + b.height / 2);
+    const model = root.querySelector('[data-crew] svg');
+    const add = (from, x, y, size, dir) => {
+      const el = from.cloneNode(true);
+      [...el.attributes].forEach((t) => { if (t.name.startsWith('data-')) el.removeAttribute(t.name); });
+      if (from === model) el.querySelectorAll('[data-cube],[data-ball]').forEach((c) => c.remove());
+      el.style.visibility = 'hidden';
+      layer.append(el);
+      const a = { el, legs: [...el.querySelectorAll('[data-leg]')], x, y, dir, size, step: Math.random(), wait: 0, pace: 420 };
+      z.list.push(a);
+      return a;
+    };
+    const old = z.list;
+    z.list = []; z.time = 0;
+    if (z.talk) { z.talk.remove(); z.talk = null; }
+    if (off) {
+      const seen = [...root.querySelectorAll('[data-ant] svg,[data-crew] > svg,[data-gang] svg,[data-edge-ants] svg,[data-baby]')].filter((el) => getComputedStyle(el).visibility === 'visible');
+      seen.forEach((el) => {
+        const r = el.getBoundingClientRect(), x = r.left + r.width / 2, y = r.top + r.height / 2, m = el.style.transform;
+        if (!r.width || y < 0 || y > H || x < -20 || x > W + 20) return;
+        add(el, x, y, parseFloat((m.match(/scale\(([\d.]+)/) || [0, 0.5])[1]), parseFloat((m.match(/rotate\((-?[\d.]+)/) || [0, 0])[1]) * Math.PI / 180);
+      });
+      old.forEach((a) => add(a.el, a.x, a.y, a.size, a.dir));
+      for (let n = z.list.length; n < 7; n++) add(model, n % 2 ? -30 : W + 30, H * (0.35 + 0.09 * n), 0.52, n % 2 ? 0 : Math.PI);
+      z.list.forEach((a, n) => { a.home = true; a.wait = Math.min(0.9, n * 0.05); a.pace = Math.max(320, Math.hypot(a.x - bx, a.y - by) / 1.5); });
+      z.mode = 'bed'; z.talk = this.napBubble();
+      this.napRoom(true);
+    } else {
+      const day = new Date().toLocaleDateString('en-GB', { weekday: 'long' });
+      const lines = ['What?! It’s morning already?', 'Ugh. Another boring ' + day + ' morning.', 'I need my morning coffee!', 'Tea for me, please.', 'Five more minutes...', 'Okay team, let’s go to work!'];
+      const cols = Math.max(2, Math.min(6, Math.floor((W - 12) / 182))), top = Math.max(b.bottom, root.querySelector('.topbar').getBoundingClientRect().bottom) + 34;
+      lines.forEach((words, n) => {
+        const a = add(model, bx, by, 0.6, Math.PI / 2);
+        a.wait = n * 0.18; a.pace = 460;
+        a.tx = W * ((n % cols) + 0.5) / cols; a.ty = top + Math.floor(n / cols) * 112;
+        a.bubble = this.napBubble(); a.bubble.textContent = words; a.bubble.style.maxWidth = Math.min(200, W / cols - 12) + 'px'; a.talk = 1.6 + n * 0.75;
+      });
+      z.mode = 'wake'; z.end = 9;
+      this.napBtn.querySelector('[data-word]').textContent = this.napBtn.dataset.rest;
+      this.napBtn.setAttribute('aria-label', 'Let the ants sleep');
+    }
+    old.forEach((a) => { a.el.remove(); if (a.bubble) a.bubble.remove(); });
+  }
+  // Top and Up buttons: they appear after about one screen of scrolling
+  watchScroll() {
+    this.onScroll = () => {
+      const main = this.liftBox && this.liftBox.parentNode.querySelector('main');
+      if (!main) return;
+      const deep = main.getBoundingClientRect().top < -500;
+      if (deep !== !!this.state.deep) this.setState({ deep });
+    };
+    document.addEventListener('scroll', this.onScroll, { capture: true, passive: true });
+    this.onScroll();
+    // Every page opens at its top, even if it was left scrolled down
+    const rise = () => window.scrollTo({ top: 0, left: 0, behavior: 'instant' });
+    let away = true;
+    this.shown = new IntersectionObserver((seen) => {
+      const here = seen[seen.length - 1].isIntersecting;
+      if (here && away) rise();
+      away = !here;
+    });
+    this.shown.observe(document.documentElement);
+    this.onLeave = (e) => {
+      const link = e.target.closest && e.target.closest('a[href*=".html"]');
+      if (link && !e.metaKey && !e.ctrlKey && !e.shiftKey) setTimeout(rise, 400);
+    };
+    document.addEventListener('click', this.onLeave, true);
+  }
+  unwatchScroll() {
+    document.removeEventListener('scroll', this.onScroll, { capture: true });
+    document.removeEventListener('click', this.onLeave, true);
+    this.shown.disconnect();
+  }
+  glide(el) {
+    const calm = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    el.scrollIntoView({ behavior: calm ? 'auto' : 'smooth', block: 'start' });
+  }
+  lift() {
+    const root = () => this.liftBox.parentNode;
+    return {
+      box: this.keepLift || (this.keepLift = (el) => { this.liftBox = el; }),
+      seen: this.state && this.state.deep ? 'visible' : 'hidden',
+      fade: this.state && this.state.deep ? 1 : 0,
+      top: () => this.glide(root()),
+      up: () => {
+        const edge = root().querySelector('.topbar').getBoundingClientRect().bottom;
+        const above = [...root().querySelectorAll('main > section, footer')]
+          .filter((s) => s.getBoundingClientRect().top < edge - 8);
+        this.glide(above.length > 1 ? above[above.length - 1] : root());
+      },
+    };
+  }
+  // pick a filter; if the list is already scrolled, start it again from its first project
+  choose(k, chip) {
+    this.setState({ f: k });
+    const bar = chip.closest('.filters'), list = bar.nextElementSibling;
+    chip.parentNode.scrollTo({ left: chip.offsetLeft - 60 });
+    setTimeout(() => {
+      if (list.getBoundingClientRect().top < bar.getBoundingClientRect().bottom - 1) list.scrollIntoView({ block: 'start' });
+    }, 50);
+  }
+  renderVals() {
+    const keys = ['All', 'VR', 'MR', 'AR', '3D', 'Film', 'UI', 'Research'];
+    const f = this.state.f, on = {}, pick = {}, show = {};
+    keys.forEach((k) => {
+      on['k' + k] = f === k ? 'true' : 'false';
+      pick['k' + k] = (e) => this.choose(k, e.currentTarget);
+      show['k' + k] = f === 'All' || f === k;
+    });
+    show.kNew = f === 'All';
+    return { lift: this.lift(), on, pick, show, hasMore: f !== 'Research' };
+  }
+}
+</script>
 </body>
 </html>
