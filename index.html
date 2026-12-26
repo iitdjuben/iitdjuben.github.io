@@ -128,6 +128,7 @@ main > section{background-image:radial-gradient(circle at center,#BDBDC6 1px,tra
 .chat[data-on]{opacity:1}
 .chat::after{content:"";position:absolute;top:50%;left:-7px;width:11px;height:11px;margin-top:-6px;background:#FFFFFF;border:solid #18181B;border-width:0 0 1.5px 1.5px;transform:rotate(45deg)}
 .chat[data-right]::after{left:auto;right:-7px;transform:rotate(225deg)}
+.chat[data-right]::before{content:"Dr. Ant";display:block;font-size:13px;line-height:1.35;font-weight:600;color:#B93A08}
 @media (prefers-reduced-motion:reduce){.slot,.chat{transition:none}}
 .hold{position:absolute;left:34%;top:46%;margin:0;padding:6px 14px;transform:translate(-50%,-50%);border-radius:999px;background:#18181B;color:#FFFFFF;font:500 14px/1.3 Lexend,sans-serif;white-space:nowrap;pointer-events:none;transition:opacity .2s}
 [data-on] > .hold{opacity:0}
@@ -604,7 +605,7 @@ class Component extends DCLogic {
       bubble.style.transform = `translate(${x.toFixed(1)}px,${(one.y - 20 - bubble.offsetHeight).toFixed(1)}px)`;
     }
   }
-  // A baby ant and its mama tell the story of my education and experience, one row at a time. 0 = the baby, 1 = its mama
+  // A baby ant and its mama tell the story of my education and experience, one row at a time. 0 = the baby, 1 = its mama, Dr. Ant
   story(dt) {
     const box = this.liftBox && this.liftBox.parentNode.querySelector('[data-story]');
     if (!box) return;
